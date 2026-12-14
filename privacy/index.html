@@ -123,7 +123,7 @@
         <h1>Privacy Policy</h1>
         <p class="lead">What ByeFeed collects, what stays on your phone, where your data is stored, who can see it,
           how long it is kept, and how to delete it.</p>
-        <p class="meta">Last updated: 9 November 2026</p>
+        <p class="meta">Last updated: 13 December 2026</p>
       </div>
     </div>
 
@@ -157,6 +157,7 @@
             <li><a href="#changes">23. Changes to this policy</a></li>
             <li><a href="#ai">24. AI disclosure</a></li>
             <li><a href="#contact">25. Contact</a></li>
+            <li><a href="#ios">26. ByeFeed on iPhone and iPad</a></li>
           </ol>
         </nav>
       </details>
@@ -165,15 +166,18 @@
 
         <section id="scope" aria-labelledby="h-scope">
           <h2 id="h-scope">1. Introduction and scope</h2>
-          <p>ByeFeed is an app, website and short-form feed blocker for Android, made by <strong>Bros Dolz LLC</strong>
+          <p>ByeFeed is a blocking app made by <strong>Bros Dolz LLC</strong>
             (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers:</p>
           <ul>
-            <li>the ByeFeed Android app (package name <code>com.byefeed.app</code>), and</li>
+            <li>the ByeFeed Android app (package name <code>com.byefeed.app</code>),</li>
+            <li>the ByeFeed iPhone and iPad app (see <a href="#ios">the iOS section</a>), and</li>
             <li>this website, <strong>byefeed.app</strong>.</li>
           </ul>
           <p>It explains what information each of them handles, why, where it goes, how long it is kept and what choices
             you have. It doesn&rsquo;t cover services you reach through the app that have their own privacy policies,
-            such as Google Play and Google Sign-In.</p>
+            such as the App Store, Google Play and Google Sign-In.</p>
+          <p>The sections below describe Android features and shared practices. The <a href="#ios">iOS section</a>
+            describes which features and data practices apply on iPhone and iPad.</p>
           <p>Bros Dolz LLC is responsible for the data described here. You can reach us at <a
               href="mailto:support@brosdolz.com">support@brosdolz.com</a>, or by post at Bros Dolz LLC, 418 Broadway Ste
             N, Albany, NY 12207-2922, United States.</p>
@@ -198,8 +202,8 @@
             <li><strong>Pacts are judged by our server.</strong> If you make a pact, our server keeps when it started,
               when it ends and how it went, and decides the trophies it earns. Pact requests contain a settings
               fingerprint and a random installation ID; your group&rsquo;s actual settings are stored separately in
-              your cloud backup (<a href="#pact-info">section 3</a>). Presets you start while signed in are judged the
-              same way, and their requests name only the preset and its length (<a href="#preset-info">section
+              your cloud backup (<a href="#pact-info">section 3</a>). Modes you start while signed in are judged the
+              same way, and their requests name only the mode and its length (<a href="#preset-info">section
                 3</a>).</li>
             <li><strong>Payments go through Google Play.</strong> We never see your card or bank details.</li>
             <li><strong>No ads, no tracking and no crash-reporting service.</strong> We count anonymous totals for
@@ -314,9 +318,10 @@
                   <td>You delete the account</td>
                 </tr>
                 <tr>
-                  <th scope="row">Preset runs</th>
-                  <td>You start a preset while signed in with an email address</td>
-                  <td>To decide whether a preset was kept and award its trophies once a day</td>
+                  <th scope="row">Mode runs</th>
+                  <td>You start one of the seven modes while signed in with an email address</td>
+                  <td>To decide whether a mode was kept and award its trophies, up to the number of times a day it
+                    pays</td>
                   <td>You delete the account</td>
                 </tr>
                 <tr>
@@ -440,7 +445,7 @@
               streak is kept apart and the board shows the one from the phone that counted the latest day. The
               public board shows the number and your rank. The date and the installation ID are not shown to other
               users. The streak is counted on your phone, rather than independently verified by the server.</li>
-            <li><strong>Your trophies</strong>, which our server works out from the pacts and presets it confirmed
+            <li><strong>Your trophies</strong>, which our server works out from the pacts and modes it confirmed
               you kept (<a href="#pact-info">below</a>).</li>
             <li><strong>Your hand</strong>, the hand you dressed in ByeFeed, as a small picture beside your username.
               Only its skin tone, pose and background colour are sent, never a photo. The join screen lists it, and
@@ -485,21 +490,24 @@
             cloud backup does include your group&rsquo;s settings, as described <a href="#backup-data">above</a>, so
             the fingerprint does not make those separately stored settings anonymous.</p>
 
-          <h3 id="preset-info">Presets</h3>
-          <p>Presets are ready-made blocks you start with one tap, such as Focus mode or Night owl. Keeping one to the
-            end earns trophies, once per preset per day. If you start one while signed in with an email address, our
-            server keeps, for each run:</p>
+          <h3 id="preset-info">Modes</h3>
+          <p>Modes (called presets before November 2026) are blocks you start with one tap. ByeFeed has seven ready-made
+            ones, such as Focus mode or Night owl. Keeping one to the end earns trophies: once per mode per day, and up
+            to 3 times a day for Meditation and Focus mode. If you start one of the seven while signed in with an email
+            address, our server keeps, for each run:</p>
           <ul>
-            <li>which preset it was and the trophies it pays;</li>
+            <li>which mode it was and the trophies it pays;</li>
             <li>when it started and when it ends, by our server&rsquo;s clock, and the calendar day it counts for (your
               phone sends its time zone offset for this);</li>
             <li>whether it was kept, broken (blocking was paused, or ByeFeed&rsquo;s accessibility service was turned
               off) or ended early, and when;</li>
             <li>the random ID for the installation of ByeFeed it runs on.</li>
           </ul>
-          <p>Preset requests contain the preset&rsquo;s name and its length, never the apps or websites it blocks,
-            which stay on your phone. Without an account, or offline, a preset blocks just the same and nothing is sent.
-            None of this is shown to anyone else; only your trophy total is, and only if you join the leaderboard.</p>
+          <p>Mode requests contain the mode&rsquo;s name and its length, never the apps or websites it blocks,
+            which stay on your phone. Without an account, or offline, a mode blocks just the same and nothing is sent.
+            Modes you make yourself (with ByeFeed Pro) stay on your phone: nothing about them or their runs is sent,
+            and they earn no trophies. None of this is shown to anyone else; only your trophy total is, and only if you
+            join the leaderboard.</p>
 
           <h3 id="discovery-info">How you heard about ByeFeed</h3>
           <p>Near the end of setup, once your plan is on, ByeFeed asks <span class="ui">How did you hear about
@@ -578,7 +586,7 @@
           <h3>Usage access</h3>
           <p>If you allow <strong>usage access</strong>, ByeFeed reads how long you spend in each app to show your
             statistics, and uses it to recognise the app in front of you more reliably. If you tap <span
-              class="ui">See your actual screen time</span> during setup and turn usage access on, it also adds up
+              class="ui">Show my screen time</span> during setup and turn usage access on, it also adds up
             your screen time from the last 7 days to show you your daily average and your top 3 apps. You can skip
             this; setup never asks for usage access unless you choose to see it. This usage data stays on your phone. Only the
             statistics counters listed above are part of the cloud backup.</p>
@@ -609,9 +617,9 @@
             to this installation within 24 hours of its phone last checking in (<a href="#pact-info">section 3</a>);
             otherwise it can no longer earn its trophies.</p>
           <p>ByeFeed also notes on your phone when its accessibility service was last running and when it was switched
-            off, so a pact breaks only when the service stays off for 24 hours or more, and a preset breaks if it is
-            switched off while the preset runs. Your presets, how you set them up and the runs of the last 45 days
-            are kept on your phone too. None of this is sent to our server.</p>
+            off, so a pact breaks only when the service stays off for 24 hours or more, and a mode breaks if it is
+            switched off while the mode runs. Your modes, the ones you made, how you set them up and the runs of the
+            last 45 days are kept on your phone too. None of this is sent to our server.</p>
           <p>ByeFeed turns off Android&rsquo;s automatic app backup, so none of this is copied to your Google Drive
             backup.</p>
         </section>
@@ -705,15 +713,16 @@
                     totals)</td>
                 </tr>
                 <tr>
-                  <th scope="row">Preset runs</th>
-                  <td>Only if you start a preset while signed in with an email address: account ID, which preset, the
+                  <th scope="row">Mode runs</th>
+                  <td>Only if you start one of the seven modes while signed in with an email address: account ID, which
+                    mode, the
                     trophies it pays, when it started and ends, the calendar day it counts for, how and when it ended,
                     and a random ID for the installation it ran on (see <a href="#preset-info">section 3</a>)</td>
                   <td>Your own signed-in account, through our server functions, and the people who run ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Trophies</th>
-                  <td>One line for each pact or preset you kept that paid: account ID, the pact or preset run, the
+                  <td>One line for each pact or mode you kept that paid: account ID, the pact or mode run, the
                     trophies it paid and when</td>
                   <td>Your own signed-in account and the people who run ByeFeed. Your total is shown to other people
                     only while you are on the leaderboard</td>
@@ -743,8 +752,8 @@
         <section id="technical" aria-labelledby="h-technical">
           <h2 id="h-technical">6. Device and technical information</h2>
           <ul>
-            <li><strong>Installation ID for pacts and presets.</strong> ByeFeed creates a random ID for this
-              installation of the app and sends it with pact and preset requests, linked to your account. Clearing Android app data or reinstalling
+            <li><strong>Installation ID for pacts and modes.</strong> ByeFeed creates a random ID for this
+              installation of the app and sends it with pact and mode requests, linked to your account. Clearing Android app data or reinstalling
               creates a new one. It does not collect your advertising ID, Android ID, IMEI, serial number or phone
               number.</li>
             <li><strong>App platform.</strong> When the app opens while you are signed in, it tells our server whether
@@ -754,7 +763,7 @@
                 problem</span> contains technical details about your phone and the app (see <a href="#support">section
                 19</a>). It only reaches us if you choose to send it.</li>
             <li><strong>IP addresses.</strong> When the app connects to Supabase (to sign in, back up, verify a purchase,
-              redeem a code, use the leaderboard, pacts or presets, or check and report events for in-app messages), Supabase
+              redeem a code, use the leaderboard, pacts or modes, or check and report events for in-app messages), Supabase
               receives your IP address and ordinary request metadata as part of the connection. This includes requests
               without an account. It may keep them in its
               service logs for security and operation, and its sign-in log can include the IP address used. We
@@ -832,9 +841,9 @@
                     kept, and paying its trophies once</td>
                 </tr>
                 <tr>
-                  <th scope="row">Preset runs</th>
-                  <td>Deciding, by our server&rsquo;s clock, whether a preset was kept, and paying its trophies once a
-                    day</td>
+                  <th scope="row">Mode runs</th>
+                  <td>Deciding, by our server&rsquo;s clock, whether a mode was kept, and paying its trophies up to the
+                    number of times a day it pays</td>
                 </tr>
                 <tr>
                   <th scope="row">In-app messages</th>
@@ -877,8 +886,8 @@
             <li><strong>How you heard about ByeFeed</strong>: until you remove it on your account page or delete the
               account. An answer waiting on your phone for an account is deleted from the phone once it is sent, or
               when you sign out, delete your account or clear data.</li>
-            <li><strong>Username, pacts, preset runs and trophies</strong>: until you delete the account. A broken or
-              ended pact or preset run is kept too, so it can never be counted twice or brought back.</li>
+            <li><strong>Username, pacts, mode runs and trophies</strong>: until you delete the account. A broken or
+              ended pact or mode run is kept too, so it can never be counted twice or brought back.</li>
             <li><strong>Failed code attempts</strong>: entries older than 24 hours are removed when the next signed-in
               redemption request runs, or when the account is deleted. Cleanup is request-driven, so they may remain
               longer than 24 hours if no further request runs.</li>
@@ -918,7 +927,7 @@
             your entry, your streak and your hand off the board.</p>
           <p>Both delete your account <strong>immediately</strong> after the server confirms the request. Deleting the account also deletes the live records
             linked to it: your profile (with how you heard about ByeFeed), cloud backup, subscription record, code redemptions, username, leaderboard
-            entry, pacts, preset runs, trophies, transfer tokens and message recipient records, and it removes the target account ID from
+            entry, pacts, mode runs, trophies, transfer tokens and message recipient records, and it removes the target account ID from
             admin action entries. The app then resets its records on the current phone.</p>
           <p>What deletion doesn&rsquo;t touch:</p>
           <ul>
@@ -950,7 +959,7 @@
               backup.</li>
             <li><strong>Other people who use ByeFeed</strong>, but only if you join the leaderboard, and only your
               username, your hand, your current streak and your trophies. Nobody can read the rest of your
-              entry, your pacts, your preset runs or any
+              entry, your pacts, your mode runs or any
               other record.</li>
             <li><strong>Bros Dolz LLC</strong>: the people who run ByeFeed can access the database through
               Supabase&rsquo;s administration tools and our own admin dashboard, and do so when needed to run the
@@ -982,7 +991,7 @@
                   <td>Accounts and sign-in, the PostgreSQL database, and the server functions that verify purchases and
                     receive Google Play updates</td>
                   <td>Account ID, email address, password hash, Google sign-in details, your cloud backup, purchase and
-                    redemption records, usernames, leaderboard entries, pacts, preset runs and trophies,
+                    redemption records, usernames, leaderboard entries, pacts, mode runs and trophies,
                     installation IDs and pact fingerprints, message requests and events, and connection information such as IP addresses</td>
                 </tr>
                 <tr>
@@ -1109,7 +1118,7 @@
                   <th scope="row">Notifications</th>
                   <td>The &ldquo;blocking is on&rdquo; notification, time left in a session, blocking paused,
                     reminders about missing permissions, and your progress: the weekly
-                    recap, the evening before a rest day, and a pact or preset you kept. They are all made on your
+                    recap, the evening before a rest day, and a pact or mode you kept. They are all made on your
                     phone; none is sent from our
                     servers. Each can be switched off in your phone&rsquo;s settings</td>
                   <td>Optional</td>
@@ -1133,7 +1142,7 @@
                 <tr>
                   <th scope="row">Internet and network state</th>
                   <td>Signing in, backing up, verifying purchases, redeeming codes, fetching in-app messages and
-                    reporting their events, using the leaderboard, pacts and presets, downloading adult-site lists, and
+                    reporting their events, using the leaderboard, pacts and modes, downloading adult-site lists, and
                     retrying a backup when your connection comes back
                   </td>
                   <td>Granted automatically</td>
@@ -1367,6 +1376,35 @@
           <p>By post: Bros Dolz LLC, 418 Broadway Ste N, Albany, NY 12207-2922, United States.</p>
         </section>
 
+        <section id="ios" aria-labelledby="h-ios">
+          <h2 id="h-ios">26. ByeFeed on iPhone and iPad</h2>
+          <p>ByeFeed asks for permission to use Apple&rsquo;s Screen Time controls. Your blocking selections,
+            browsing history, and Screen Time usage report stay on your device. The iPhone and iPad app keeps your
+            blocking setup on the device. You can revoke Screen Time access in your device settings.</p>
+          <p>Supabase stores your account ID and email address if you sign in. Sign in with Apple provides an account
+            identifier and can provide your email address or a private relay address, depending on your choice.
+            If you join the leaderboard, other participants can see your username, customized avatar, streak, and
+            trophies. Our server also stores account activity needed to run pacts and presets. We count views, taps,
+            and dismissals of in-app messages in aggregate.</p>
+          <p>A Live Activity can show your session or pause timer. To deliver it, our server processes a per-installation
+            identifier, Apple push tokens, and session or pause timing. These timer records are held separately from
+            the ByeFeed account and used to deliver updates through Apple Push Notification service. We also use an
+            installation identifier with account-linked pact and preset requests.</p>
+          <p>Supabase receives IP addresses and request metadata when the app connects. Its service logs may retain
+            an approximate city or country derived from the IP address for service operation and security. If you
+            choose to send a problem report, we receive your support email and any app, device, error, or crash
+            details you send with it.</p>
+          <p>Apple processes subscription payments. ByeFeed stores the App Store transaction identifiers, plan, and
+            subscription status to verify and restore access and operate the subscription service. Payment card
+            details go to Apple.</p>
+          <p>To delete your ByeFeed account, open <strong>Settings</strong>, tap the row under <strong>Account</strong>,
+            and choose <strong>Delete account</strong>. If you linked Sign in with Apple, the app asks for Apple
+            confirmation to remove its access. The <a href="../delete-account/index.html#quick">Delete Account page</a>
+            explains how to remove Apple access manually if you delete without confirmation. Manage or cancel
+            subscriptions separately in <a href="https://apps.apple.com/account/subscriptions">Apple Subscriptions</a>.</p>
+          <p>For help with device records or other data requests, email <a
+              href="mailto:support@brosdolz.com">support@brosdolz.com</a>.</p>
+        </section>
       </article>
     </div>
   </main>

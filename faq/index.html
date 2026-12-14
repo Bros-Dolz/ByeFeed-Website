@@ -147,8 +147,9 @@
           <details class="faq-item" id="iphone">
             <summary>Is ByeFeed available on iPhone?</summary>
             <div class="answer">
-              <p>No. ByeFeed is Android only right now, and there is no App Store version for iPhone or iPad. We
-                don&rsquo;t have a date to share for one, so we won&rsquo;t promise it.</p>
+              <p>ByeFeed for iPhone and iPad is in preparation. It uses Apple&rsquo;s Screen Time controls to block
+                apps and websites that you select. The App Store will list supported devices and operating systems
+                when it&rsquo;s available.</p>
             </div>
           </details>
           <details class="faq-item" id="platforms-supported">
@@ -156,15 +157,17 @@
             <div class="answer">
               <p>Android devices running <strong>Android 7.0 or later</strong>, with the app installed from <a
                   href="https://play.google.com/store/apps/details?id=com.byefeed.app">Google Play</a>.</p>
-              <p>There is no iPhone, web or desktop version. This website is for information, account help and legal
-                pages; you can&rsquo;t sign in or use ByeFeed here.</p>
+              <p>The iPhone and iPad version will be available through the App Store. Use this website for information,
+                account help and legal pages.</p>
             </div>
           </details>
           <details class="faq-item" id="offline">
             <summary>Does ByeFeed work offline?</summary>
             <div class="answer">
               <p>Yes. Every blocking decision is made on your phone and never needs a connection.</p>
-              <p>A connection is only needed to sign in, to back up or sync, and to check a subscription with Google
+              <p>On iPhone and iPad, a connection is needed for services such as account access, subscription checks,
+                and delivering Live Activity timer updates.</p>
+              <p>On Android, a connection is needed to sign in, to back up or sync, and to check a subscription with Google
                 Play. If you are offline, a Pro subscription keeps working for up to 7 days before it needs to be
                 checked again.</p>
             </div>
@@ -178,6 +181,8 @@
           <details class="faq-item" id="data">
             <summary>What data does ByeFeed collect?</summary>
             <div class="answer">
+              <p>For iPhone and iPad, see <a href="../privacy/index.html#ios">the iOS section of the Privacy Policy</a>.
+                Your Screen Time report and blocking selections stay on your device. The details below describe Android.</p>
               <p>It depends on whether you have an account:</p>
               <ul>
                 <li><strong>Without an account:</strong> your block groups, settings and statistics stay on your phone.
@@ -197,8 +202,10 @@
                   Our server uses them to decide whether you kept it and to pay its trophies once. The fingerprint
                   hides the settings within pact requests; your cloud backup stores those settings separately. On a
                   new phone you can move the pact there within 24 hours of the old one last checking in.</li>
-                <li><strong>If you start a preset while signed in:</strong> which preset, when it started and ends, and
-                  how it went, so our server can pay its trophies once a day. Never the apps or sites it blocks.</li>
+                <li><strong>If you start one of the seven modes while signed in:</strong> which mode, when it started
+                  and ends, and how it went, so our server can pay its trophies (once a day, or up to 3 times a day for
+                  Meditation and Focus mode). Never the apps or sites it blocks. Modes you make yourself stay on your
+                  phone.</li>
                 <li><strong>If you answer how you heard about ByeFeed:</strong> setup asks once, and you can skip it.
                   With an account, we keep the answer you picked (or that you skipped) and look at it only as totals.
                   You can change or remove it on your account page.</li>
@@ -217,7 +224,8 @@
               <p>We don&rsquo;t sell or rent personal data, and we don&rsquo;t share it for advertising. ByeFeed
                 contains no advertising, analytics or tracking SDKs.</p>
               <p>Data is shared only with the services needed to run ByeFeed: Supabase (accounts and cloud backup),
-                Google (Google sign-in and Google Play purchases) and our email provider (the sign-in codes we email
+                Apple (Sign in with Apple, App Store purchases and Live Activity delivery), Google (Google sign-in and
+                Google Play purchases) and our email provider (the sign-in codes we email
                 you). The <a href="../privacy/index.html#third-parties">Privacy Policy</a> explains what each one
                 handles. If you join the leaderboard, other users can also see your username, your hand, your
                 rank, streak and trophies.
@@ -227,6 +235,8 @@
           <details class="faq-item" id="detection">
             <summary>How does ByeFeed know when to block something?</summary>
             <div class="answer">
+              <p>On iPhone and iPad, ByeFeed uses Apple&rsquo;s Screen Time controls and your selected apps and sites.
+                The Android accessibility features described below apply to Android.</p>
               <p>It watches only for the triggers you set up, and ignores everything else. ByeFeed uses Android&rsquo;s
                 accessibility service, which lets it know when the app or screen in front of you changes. Each time, it
                 runs only the checks your block list needs:</p>
@@ -251,7 +261,8 @@
           <details class="faq-item" id="permissions">
             <summary>Why does ByeFeed ask for so many permissions?</summary>
             <div class="answer">
-              <p>A blocker has to notice when a blocked app or site opens and put something in front of it. That needs
+              <p>On iPhone and iPad, give ByeFeed Screen Time access to block the apps and websites you select.</p>
+              <p>On Android, a blocker has to notice when a blocked app or site opens and put something in front of it. That needs
                 the accessibility service, permission to display over other apps, and a background service that keeps
                 running. Usage access powers your statistics. Each permission is asked for when a feature needs it, and
                 the app tells you whether that feature needs it or just works better with it.</p>
@@ -276,9 +287,11 @@
           <details class="faq-item" id="no-account">
             <summary>Can I use ByeFeed without creating an account?</summary>
             <div class="answer">
-              <p>Yes. Choose <strong>Continue without an account</strong> during setup and every blocking feature works.
-                Nothing is created on our servers, and your setup stays on your phone.</p>
-              <p>An account adds cloud backup and sync across devices. You can add one at any time under
+              <p>Yes. Blocking works without creating a ByeFeed account, and your setup stays on your device.</p>
+              <p>On iPhone and iPad, you can use blocking without signing in. Use Sign in with Apple or an email
+                account to access account features. Apple subscriptions require a signed-in ByeFeed account. Blocking
+                setup stays on your iPhone or iPad.</p>
+              <p>On Android, an account adds cloud backup and sync across devices. You can add one at any time under
                 <strong>Settings &rarr; Account &rarr; Sign in</strong>, with Google or with an email address and
                 password. You can also subscribe to Pro without an account: Google Play confirms the purchase on your
                 phone.</p>
@@ -296,7 +309,8 @@
                   still exists until you delete it.</li>
                 <li><strong>Account with no email</strong>: you have an account with no email address, created when you
                   redeemed a code. Tap it to see its <strong>Account ID</strong>.</li>
-                <li><strong>Your email address</strong> (partly hidden): you have an email or Google account.</li>
+                <li><strong>Your email address</strong> (partly hidden): you have a signed-in account. Sign in with Apple
+                  can show a private relay address.</li>
               </ul>
               <p>The <a href="../delete-account/index.html#check">Delete Account page</a> explains each one.</p>
             </div>
@@ -307,8 +321,8 @@
               <p>In the app, open <strong>Settings</strong>, tap your email address under <strong>Account</strong>, then
                 choose <strong>Delete account</strong>. If you see <strong>Account with no email</strong> instead, tap it
                 and choose <strong>Clear data</strong>.</p>
-              <p>Deletion takes effect immediately and removes your cloud backup. It does <strong>not</strong> cancel a
-                Google Play subscription; cancel that in the Play Store. If you can&rsquo;t open the app, the <a
+              <p>Deletion takes effect once the server confirms it and removes any cloud backup tied to the account.
+                Cancel subscriptions separately through Apple or Google Play. If you can&rsquo;t open the app, the <a
                   href="../delete-account/index.html">Delete Account page</a> explains how to ask us instead.</p>
             </div>
           </details>
@@ -330,8 +344,9 @@
                 <li><strong>Account with no email?</strong> It can only be reached from the phone it was created on. If
                   the app was uninstalled or its data cleared, the account can&rsquo;t be recovered.</li>
               </ul>
-              <p>Your Pro subscription belongs to your Google Play account, not your ByeFeed account. Install ByeFeed on
-                a phone signed in to the same Google Play account and it is recognised again.</p>
+              <p>To restore an Apple purchase, sign in with the Apple Account and ByeFeed account used for the purchase,
+                then choose <strong>Restore purchases</strong> in ByeFeed. For Google Play purchases, use the Google Play
+                account that made the purchase and the original ByeFeed account if you linked one.</p>
             </div>
           </details>
         </div>
@@ -343,18 +358,23 @@
           <details class="faq-item" id="free-vs-pro">
             <summary>What&rsquo;s free, and what does Pro add?</summary>
             <div class="answer">
-              <p><strong>Free:</strong> every blocking feature (apps, websites, keywords, all nine short-form apps,
+              <p>On iPhone and iPad, the free app blocks selected apps and websites. Pro adds extended statistics,
+                more blocking groups and custom block screens. Go to <strong>Settings &rarr; Upgrade</strong> for
+                Monthly or Yearly and the localized App Store price.</p>
+              <p><strong>Free on Android:</strong> every blocking feature (apps, websites, keywords, all nine short-form apps,
                 schedules, session limits, Strict mode, PIN, countdowns and Prevent Uninstall) inside one block group,
-                the seven presets, plus today&rsquo;s statistics, three home-screen widgets, and cloud backup if you sign in.</p>
-              <p><strong>Pro</strong> adds unlimited block groups, weekly and custom-range statistics, the weekly
-                screen-time widget, and presets set up your way (which apps, and a longer length). It comes as a monthly or yearly subscription, or a one-time lifetime purchase. See
+                the seven modes, plus today&rsquo;s statistics, three home-screen widgets, and cloud backup if you sign in.</p>
+              <p><strong>Pro on Android</strong> adds unlimited block groups, weekly and custom-range statistics, the weekly
+                screen-time widget, modes set up your way (which apps, and a longer length), and modes of your own. It comes as a monthly or yearly subscription, or a one-time lifetime purchase. See
                 <a href="../index.html#pricing">prices in your currency</a>.</p>
             </div>
           </details>
           <details class="faq-item" id="cancel">
             <summary>How do I cancel a subscription?</summary>
             <div class="answer">
-              <p>Subscriptions are managed by Google Play. Open the Play Store, tap your profile picture, then
+              <p>For an Apple purchase, open <a href="https://apps.apple.com/account/subscriptions">Apple Subscriptions</a>
+                or use <strong>Manage Apple subscription</strong> in ByeFeed.</p>
+              <p>For a Google Play purchase, open the Play Store, tap your profile picture, then
                 <strong>Payments &amp; subscriptions &rarr; Subscriptions</strong>, choose ByeFeed and cancel. You can
                 also go straight to <a
                   href="https://play.google.com/store/account/subscriptions">play.google.com/store/account/subscriptions</a>,
@@ -366,7 +386,9 @@
           <details class="faq-item" id="refund">
             <summary>How can I request a refund?</summary>
             <div class="answer">
-              <p>ByeFeed is sold through Google Play, so refunds are handled under Google Play&rsquo;s refund policy. To
+              <p>For an Apple purchase, sign in to <a href="https://reportaproblem.apple.com/">Apple&rsquo;s Report a Problem</a>
+                to request a refund.</p>
+              <p>Google Play refunds are handled under Google Play&rsquo;s refund policy. To
                 ask for one, open your <a href="https://play.google.com/store/account/orderhistory">Google Play order
                   history</a>, find the ByeFeed purchase and choose <strong>Request a refund</strong>, or follow
                 Google&rsquo;s guide, <a href="https://support.google.com/googleplay/answer/2479637">Get refunds on
@@ -394,7 +416,7 @@
             <summary>How can I contact support?</summary>
             <div class="answer">
               <p>Email <a href="mailto:support@brosdolz.com">support@brosdolz.com</a>. Tell us what you need help with,
-                and for a technical problem, your phone model and Android version.</p>
+                and for a technical problem, your device model and operating system version.</p>
               <p>Please never send your password, PIN, a verification code or card details. We will never ask for them.
               </p>
             </div>
@@ -403,8 +425,7 @@
             <summary>How can I report a bug or technical problem?</summary>
             <div class="answer">
               <p>In ByeFeed, go to <strong>Settings &rarr; About &rarr; Report a problem</strong>. It opens a report
-                containing the app version, your phone&rsquo;s make and model, your Android version, a short list of
-                recent events inside the app and, if the app crashed, the crash details.</p>
+                with app and device details, recent errors, and any available crash details.</p>
               <ul>
                 <li><strong>Email report</strong> opens a pre-filled email to us. You can read and edit it before
                   sending, and nothing is sent unless you send it. If the report is long, the email holds the start of
@@ -412,7 +433,7 @@
                 <li><strong>Copy report</strong> copies it so you can paste it anywhere you like.</li>
               </ul>
               <p>If the app won&rsquo;t open, email <a href="mailto:support@brosdolz.com">support@brosdolz.com</a> with
-                your phone model, Android version and what happened.</p>
+                your device model, operating system version and what happened.</p>
             </div>
           </details>
         </div>
