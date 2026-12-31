@@ -51,6 +51,8 @@ the domain must be live before a build with those links ships.
   `assets/icons/` in the app repository. `assets/logos/`: the nine apps' logos.
 - `assets/img/screens/`: real captures of ByeFeed 1.0 with sample data, light and
   `-dark`. Replace them when a screen's design changes.
+- `assets/img/google-play-badge.png`: Google's official badge, unmodified, from
+  play.google.com/intl/en_us/badges. Never redraw, crop or recolour it.
 - `assets/img/`: favicon, app icons, and the 1200×630 link-preview image.
 
 The site loads nothing from other domains and sets no cookies. The browser's
