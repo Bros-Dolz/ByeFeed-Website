@@ -93,20 +93,30 @@
     </div>
   </header>
   <main id="main">
-    <div class="page-head">
-      <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="../index.html">Home</a></li>
-            <li><span aria-current="page">Privacy Policy</span></li>
-          </ol>
-        </nav>
-        <h1>Privacy Policy</h1>
-        <p class="lead">What ByeFeed collects, what stays on your phone, where your data is stored, who can see it,
+    <div class="page-hero field">
+      <div class="wrap page-hero-grid">
+        <div>
+          <h1>Privacy Policy</h1>
+          <p class="lead">What ByeFeed collects, what stays on your phone, where your data is stored, who can see it,
           how long it is kept, and how to delete it.</p>
-        <p class="meta">Last updated: 30 December 2026</p>
+          <p class="meta">Last updated: 30 December 2026</p>
+        </div>
+        <span class="page-hero-icon"><img src="../assets/icons/lock.svg" width="220" height="220" alt=""></span>
       </div>
     </div>
+
+    <section class="wrap brief" aria-labelledby="brief-title">
+      <h2 id="brief-title">In short</h2>
+      <ul class="brief-tiles">
+          <li><a href="#on-device"><img class="duo-l" src="../assets/icons/phone.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/phone_dark.svg" width="56" height="56" alt=""><b>Blocking runs on your phone</b><span>Screen content used for detection is not uploaded.</span></a></li>
+          <li><a href="#collect"><img class="duo-l" src="../assets/icons/profile.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="56" height="56" alt=""><b>An account is optional</b><span>Without one, your setup and statistics stay on your phone.</span></a></li>
+          <li><a href="#no-selling"><img class="duo-l" src="../assets/icons/eyeOff.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/eyeOff_dark.svg" width="56" height="56" alt=""><b>No ads, no tracking</b><span>And we don&rsquo;t sell your data.</span></a></li>
+          <li><a href="#payments"><img class="duo-l" src="../assets/icons/crown.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/crown_dark.svg" width="56" height="56" alt=""><b>We never see your card</b><span>Google Play or Apple handles the payment.</span></a></li>
+          <li><a href="#leaderboard-info"><img class="duo-l" src="../assets/icons/leaderboard.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/leaderboard_dark.svg" width="56" height="56" alt=""><b>The leaderboard is opt-in</b><span>Joining is for good, unless you delete your account.</span></a></li>
+          <li><a href="#deletion"><img class="duo-l" src="../assets/icons/trash.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/trash_dark.svg" width="56" height="56" alt=""><b>Delete your account in the app</b><span>Live account records go immediately.</span></a></li>
+      </ul>
+      <p class="brief-note">Tap one to read that part. The full policy below has the details and the exceptions.</p>
+    </section>
 
     <div class="wrap doc-layout">
       <details class="toc" open>
@@ -146,7 +156,7 @@
       <article class="doc">
 
         <section id="scope" aria-labelledby="h-scope">
-          <h2 id="h-scope">1. Introduction and scope</h2>
+          <h2 id="h-scope"><span class="num">1<span class="sr-only">.</span></span> <span>Introduction and scope</span></h2>
           <p>ByeFeed is a blocking app made by <strong>Bros Dolz LLC</strong>
             (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers:</p>
           <ul>
@@ -165,7 +175,7 @@
         </section>
 
         <section id="summary" aria-labelledby="h-summary">
-          <h2 id="h-summary">2. At a glance</h2>
+          <h2 id="h-summary"><span class="num">2<span class="sr-only">.</span></span> <span>At a glance</span></h2>
           <ul>
             <li><strong>Blocking happens on your phone.</strong> ByeFeed only watches for the triggers on your block
               list. Screen content used for detection is not uploaded. Local block events and the progress data
@@ -202,7 +212,7 @@
         </section>
 
         <section id="collect" aria-labelledby="h-collect">
-          <h2 id="h-collect">3. Information we collect</h2>
+          <h2 id="h-collect"><span class="num">3<span class="sr-only">.</span></span> <span>Information we collect</span></h2>
           <p>What we hold depends on whether you have an account. If you choose <span class="ui">Continue without an
               account</span> during setup, <strong>no account or cloud backup is created</strong>: your setup stays on your
             phone and no account record or cloud backup is created. The app can still request in-app messages and
@@ -229,88 +239,88 @@
               <tbody>
                 <tr>
                   <th scope="row">Account ID</th>
-                  <td>Any account</td>
-                  <td>To identify your account and link your backup and purchases to it</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Any account</td>
+                  <td data-label="Why">To identify your account and link your backup and purchases to it</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Email address</th>
-                  <td>Email or Google accounts</td>
-                  <td>To sign you in and confirm requests are yours</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Email or Google accounts</td>
+                  <td data-label="Why">To sign you in and confirm requests are yours</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Password hash</th>
-                  <td>Email accounts</td>
-                  <td>To sign you in</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Email accounts</td>
+                  <td data-label="Why">To sign you in</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Google sign-in details</th>
-                  <td>Google accounts</td>
-                  <td>To sign you in without a password</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Google accounts</td>
+                  <td data-label="Why">To sign you in without a password</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">App platform (Android or iOS)</th>
-                  <td>Any account</td>
-                  <td>To know which ByeFeed app each account uses, so we can support it</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Any account</td>
+                  <td data-label="Why">To know which ByeFeed app each account uses, so we can support it</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">How you heard about ByeFeed (optional)</th>
-                  <td>You answer or skip the question at the end of setup, and have an account</td>
-                  <td>To understand, from totals, how people discover ByeFeed</td>
-                  <td>You remove it or delete the account</td>
+                  <td data-label="When">You answer or skip the question at the end of setup, and have an account</td>
+                  <td data-label="Why">To understand, from totals, how people discover ByeFeed</td>
+                  <td data-label="Kept until">You remove it or delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Your ByeFeed setup (cloud backup)</th>
-                  <td>Any account</td>
-                  <td>To restore your setup and sync it across devices</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Any account</td>
+                  <td data-label="Why">To restore your setup and sync it across devices</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Purchase and subscription records</th>
-                  <td>Pro bought while you have an account</td>
-                  <td>To confirm Pro and keep its status current</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">Pro bought while you have an account</td>
+                  <td data-label="Why">To confirm Pro and keep its status current</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Unlock code redemptions</th>
-                  <td>You redeem a code</td>
-                  <td>To grant Pro and stop codes being guessed</td>
-                  <td>You delete the account; failed attempts become eligible for cleanup after 24 hours</td>
+                  <td data-label="When">You redeem a code</td>
+                  <td data-label="Why">To grant Pro and stop codes being guessed</td>
+                  <td data-label="Kept until">You delete the account; failed attempts become eligible for cleanup after 24 hours</td>
                 </tr>
                 <tr>
                   <th scope="row">Username</th>
-                  <td>You choose one (accounts with an email address only)</td>
-                  <td>To show you on the leaderboard, if you join it, and moderate reported names</td>
-                  <td>You delete the account; moderation records may remain as described in section 9</td>
+                  <td data-label="When">You choose one (accounts with an email address only)</td>
+                  <td data-label="Why">To show you on the leaderboard, if you join it, and moderate reported names</td>
+                  <td data-label="Kept until">You delete the account; moderation records may remain as described in section 9</td>
                 </tr>
                 <tr>
                   <th scope="row">Leaderboard entry: your streak and your hand</th>
-                  <td>You join the leaderboard</td>
-                  <td>To rank you on the leaderboard and show your hand beside your username</td>
-                  <td>You delete the account (you can&rsquo;t leave the leaderboard)</td>
+                  <td data-label="When">You join the leaderboard</td>
+                  <td data-label="Why">To rank you on the leaderboard and show your hand beside your username</td>
+                  <td data-label="Kept until">You delete the account (you can&rsquo;t leave the leaderboard)</td>
                 </tr>
                 <tr>
                   <th scope="row">Pacts and trophies</th>
-                  <td>You make a pact</td>
-                  <td>To decide whether a pact was kept and award its trophies once</td>
-                  <td>You delete the account</td>
+                  <td data-label="When">You make a pact</td>
+                  <td data-label="Why">To decide whether a pact was kept and award its trophies once</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Mode runs</th>
-                  <td>You start one of the seven modes while signed in with an email address</td>
-                  <td>To decide whether a mode was kept and award its trophies, up to the number of times a day it
+                  <td data-label="When">You start one of the seven modes while signed in with an email address</td>
+                  <td data-label="Why">To decide whether a mode was kept and award its trophies, up to the number of times a day it
                     pays</td>
-                  <td>You delete the account</td>
+                  <td data-label="Kept until">You delete the account</td>
                 </tr>
                 <tr>
                   <th scope="row">Support emails</th>
-                  <td>You write to us</td>
-                  <td>To answer you</td>
-                  <td>As long as needed to help you</td>
+                  <td data-label="When">You write to us</td>
+                  <td data-label="Why">To answer you</td>
+                  <td data-label="Kept until">As long as needed to help you</td>
                 </tr>
               </tbody>
             </table>
@@ -526,7 +536,7 @@
         </section>
 
         <section id="on-device" aria-labelledby="h-on-device">
-          <h2 id="h-on-device">4. Information processed on your phone only</h2>
+          <h2 id="h-on-device"><span class="num">4<span class="sr-only">.</span></span> <span>Information processed on your phone only</span></h2>
           <p>Blocking is decided entirely on your phone. ByeFeed checks for the triggers you set up. The screen content
             read to detect those triggers is not uploaded. Local block-event records and backed-up progress counters
             are described below.</p>
@@ -607,7 +617,7 @@
         </section>
 
         <section id="database" aria-labelledby="h-database">
-          <h2 id="h-database">5. Information stored in our database</h2>
+          <h2 id="h-database"><span class="num">5<span class="sr-only">.</span></span> <span>Information stored in our database</span></h2>
           <p>Our backend runs on <strong>Supabase</strong>, which provides the authentication service and a PostgreSQL
             database. This is every place data about an account is stored:</p>
           <div class="table-wrap" tabindex="0" role="region" aria-label="Database records">
@@ -622,105 +632,105 @@
               <tbody>
                 <tr>
                   <th scope="row">Account</th>
-                  <td>Account ID, email address, password hash (email accounts), Google sign-in details (Google
+                  <td data-label="What it contains">Account ID, email address, password hash (email accounts), Google sign-in details (Google
                     accounts), and when it was created and last signed in</td>
-                  <td>Supabase&rsquo;s authentication service</td>
+                  <td data-label="Who can read it">Supabase&rsquo;s authentication service</td>
                 </tr>
                 <tr>
                   <th scope="row">Profile</th>
-                  <td>Account ID, whether Pro is on, how you heard about ByeFeed if you answered or skipped the
+                  <td data-label="What it contains">Account ID, whether Pro is on, how you heard about ByeFeed if you answered or skipped the
                     question (and when), and when it was created and updated</td>
-                  <td>Our server functions. Your own signed-in account can read and change how you heard about
+                  <td data-label="Who can read it">Our server functions. Your own signed-in account can read and change how you heard about
                     ByeFeed; the admin dashboard shows it only as totals</td>
                 </tr>
                 <tr>
                   <th scope="row">App platform</th>
-                  <td>Account ID, Android or iOS, and when the app on each first and last reported it</td>
-                  <td>Our server functions only</td>
+                  <td data-label="What it contains">Account ID, Android or iOS, and when the app on each first and last reported it</td>
+                  <td data-label="Who can read it">Our server functions only</td>
                 </tr>
                 <tr>
                   <th scope="row">Backup</th>
-                  <td>Your ByeFeed setup (see <a href="#backup-data">section 3</a>), its format version and when it was
+                  <td data-label="What it contains">Your ByeFeed setup (see <a href="#backup-data">section 3</a>), its format version and when it was
                     last updated</td>
-                  <td>Only your own signed-in account</td>
+                  <td data-label="Who can read it">Only your own signed-in account</td>
                 </tr>
                 <tr>
                   <th scope="row">Subscription</th>
-                  <td>Plan, product, Google Play purchase token, status, auto-renew, end of the current period, start
+                  <td data-label="What it contains">Plan, product, Google Play purchase token, status, auto-renew, end of the current period, start
                     date, and the purchase record returned by Google Play</td>
-                  <td>Our server functions only</td>
+                  <td data-label="Who can read it">Our server functions only</td>
                 </tr>
                 <tr>
                   <th scope="row">Code redemptions</th>
-                  <td>The code you redeemed, when, and when its Pro ends</td>
-                  <td>Our server functions only</td>
+                  <td data-label="What it contains">The code you redeemed, when, and when its Pro ends</td>
+                  <td data-label="Who can read it">Our server functions only</td>
                 </tr>
                 <tr>
                   <th scope="row">Redemption attempts</th>
-                  <td>Account ID, codes tried and when, to stop guessing. Entries older than 24 hours are removed the
+                  <td data-label="What it contains">Account ID, codes tried and when, to stop guessing. Entries older than 24 hours are removed the
                     next time a signed-in redemption request runs</td>
-                  <td>Our server functions only</td>
+                  <td data-label="Who can read it">Our server functions only</td>
                 </tr>
                 <tr>
                   <th scope="row">Account transfer tokens</th>
-                  <td>A single-use token, used when you add an email or Google account that already has a ByeFeed
+                  <td data-label="What it contains">A single-use token, used when you add an email or Google account that already has a ByeFeed
                     account. Linked to the originating account ID, with creation, expiry and claim times; expires
                     after 15 minutes</td>
-                  <td>Our server functions only</td>
+                  <td data-label="Who can read it">Our server functions only</td>
                 </tr>
                 <tr>
                   <th scope="row">Username</th>
-                  <td>Only if you choose one: account ID, your username and when you last changed it. Reserved
+                  <td data-label="What it contains">Only if you choose one: account ID, your username and when you last changed it. Reserved
                     usernames (brand words and ones we have blocked) are kept in a list with no account IDs</td>
-                  <td>Shown to other people who use ByeFeed only while you are on the leaderboard. Otherwise: our
+                  <td data-label="Who can read it">Shown to other people who use ByeFeed only while you are on the leaderboard. Otherwise: our
                     server functions and the people who run ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Leaderboard entry</th>
-                  <td>Only if you join the leaderboard: account ID, your current streak and the last day it covers,
+                  <td data-label="What it contains">Only if you join the leaderboard: account ID, your current streak and the last day it covers,
                     when you joined and when your phone last sent your streak; for each of the last ten
                     installations of ByeFeed that sent one, its random installation ID, its streak, the last day it
                     covers and when it last sent it; your hand's skin tone, pose and background colour and when you
                     last changed it</td>
-                  <td>Your username, hand, streak and trophies are shown to other people who use ByeFeed on the board. The
+                  <td data-label="Who can read it">Your username, hand, streak and trophies are shown to other people who use ByeFeed on the board. The
                     rest: our server functions and the people who run ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Pacts</th>
-                  <td>Only if you make a pact: account ID, its length and trophies, when it started and ends, how and
+                  <td data-label="What it contains">Only if you make a pact: account ID, its length and trophies, when it started and ends, how and
                     when it ended and why, the number your phone uses for the group, a random ID for the installation it
                     runs on, the fingerprint of the group&rsquo;s settings (see <a href="#pact-info">section 3</a>),
                     when your phone last checked in and when the pact last moved to another phone</td>
-                  <td>Your own signed-in account, through our server functions, and the people who run ByeFeed (as
+                  <td data-label="Who can read it">Your own signed-in account, through our server functions, and the people who run ByeFeed (as
                     totals)</td>
                 </tr>
                 <tr>
                   <th scope="row">Mode runs</th>
-                  <td>Only if you start one of the seven modes while signed in with an email address: account ID, which
+                  <td data-label="What it contains">Only if you start one of the seven modes while signed in with an email address: account ID, which
                     mode, the
                     trophies it pays, when it started and ends, the calendar day it counts for, how and when it ended,
                     and a random ID for the installation it ran on (see <a href="#preset-info">section 3</a>)</td>
-                  <td>Your own signed-in account, through our server functions, and the people who run ByeFeed</td>
+                  <td data-label="Who can read it">Your own signed-in account, through our server functions, and the people who run ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Trophies</th>
-                  <td>One line for each pact or mode you kept that paid: account ID, the pact or mode run, the
+                  <td data-label="What it contains">One line for each pact or mode you kept that paid: account ID, the pact or mode run, the
                     trophies it paid and when</td>
-                  <td>Your own signed-in account and the people who run ByeFeed. Your total is shown to other people
+                  <td data-label="Who can read it">Your own signed-in account and the people who run ByeFeed. Your total is shown to other people
                     only while you are on the leaderboard</td>
                 </tr>
                 <tr>
                   <th scope="row">Admin actions</th>
-                  <td>Changes the people who run ByeFeed make to an account in our admin dashboard, such as turning Pro
+                  <td data-label="What it contains">Changes the people who run ByeFeed make to an account in our admin dashboard, such as turning Pro
                     on as a make-good or moderating a username: the account ID, what changed, who changed it, when,
                     and the reason they gave. Moderation details can include the username</td>
-                  <td>The people who run ByeFeed</td>
+                  <td data-label="Who can read it">The people who run ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Messages and recipient records</th>
-                  <td>Message content and, for messages sent to specific accounts, a separate recipient record linking
+                  <td data-label="What it contains">Message content and, for messages sent to specific accounts, a separate recipient record linking
                     the message to your account ID. Messages sent to everyone or to a group have no recipient list</td>
-                  <td>Your own signed-in account, and the people who run ByeFeed</td>
+                  <td data-label="Who can read it">Your own signed-in account, and the people who run ByeFeed</td>
                 </tr>
               </tbody>
             </table>
@@ -732,7 +742,7 @@
         </section>
 
         <section id="technical" aria-labelledby="h-technical">
-          <h2 id="h-technical">6. Device and technical information</h2>
+          <h2 id="h-technical"><span class="num">6<span class="sr-only">.</span></span> <span>Device and technical information</span></h2>
           <ul>
             <li><strong>Installation ID for pacts and modes.</strong> ByeFeed creates a random ID for this
               installation of the app and sends it with pact and mode requests, linked to your account. Clearing Android app data or reinstalling
@@ -766,7 +776,7 @@
         </section>
 
         <section id="cookies" aria-labelledby="h-cookies">
-          <h2 id="h-cookies">7. Cookies and local storage</h2>
+          <h2 id="h-cookies"><span class="num">7<span class="sr-only">.</span></span> <span>Cookies and local storage</span></h2>
           <p><strong>This website</strong> sets no cookies, runs no analytics and loads nothing from other companies:
             its fonts, images and scripts are all served from byefeed.app. Your browser&rsquo;s local storage is used
             for two preferences, and only if you set them: the country you pick in the pricing section
@@ -783,7 +793,7 @@
         </section>
 
         <section id="purposes" aria-labelledby="h-purposes">
-          <h2 id="h-purposes">8. Why we use it</h2>
+          <h2 id="h-purposes"><span class="num">8<span class="sr-only">.</span></span> <span>Why we use it</span></h2>
           <div class="table-wrap" tabindex="0" role="region" aria-label="Purposes">
             <table>
               <thead>
@@ -795,55 +805,55 @@
               <tbody>
                 <tr>
                   <th scope="row">Account and sign-in details</th>
-                  <td>Signing you in, keeping your backup private to you, and confirming that a request about the
+                  <td data-label="What we use it for">Signing you in, keeping your backup private to you, and confirming that a request about the
                     account really comes from you</td>
                 </tr>
                 <tr>
                   <th scope="row">Cloud backup</th>
-                  <td>Restoring your setup on a new phone or after reinstalling, and keeping your devices in sync</td>
+                  <td data-label="What we use it for">Restoring your setup on a new phone or after reinstalling, and keeping your devices in sync</td>
                 </tr>
                 <tr>
                   <th scope="row">Purchase records</th>
-                  <td>Confirming that a purchase is genuine and active, unlocking Pro, keeping its status current
+                  <td data-label="What we use it for">Confirming that a purchase is genuine and active, unlocking Pro, keeping its status current
                     through renewals, cancellations and refunds, and stopping one purchase being claimed by two accounts
                   </td>
                 </tr>
                 <tr>
                   <th scope="row">Code redemptions</th>
-                  <td>Granting Pro for the code&rsquo;s period and limiting guessing</td>
+                  <td data-label="What we use it for">Granting Pro for the code&rsquo;s period and limiting guessing</td>
                 </tr>
                 <tr>
                   <th scope="row">Username and leaderboard entry</th>
-                  <td>Showing you, with the username you chose and your hand, on the leaderboard you joined, and
+                  <td data-label="What we use it for">Showing you, with the username you chose and your hand, on the leaderboard you joined, and
                     ranking you by your current streak and by your trophies</td>
                 </tr>
                 <tr>
                   <th scope="row">Pacts and trophies</th>
-                  <td>Deciding, by our server&rsquo;s clock and with the group&rsquo;s fingerprint, whether a pact was
+                  <td data-label="What we use it for">Deciding, by our server&rsquo;s clock and with the group&rsquo;s fingerprint, whether a pact was
                     kept, and paying its trophies once</td>
                 </tr>
                 <tr>
                   <th scope="row">Mode runs</th>
-                  <td>Deciding, by our server&rsquo;s clock, whether a mode was kept, and paying its trophies up to the
+                  <td data-label="What we use it for">Deciding, by our server&rsquo;s clock, whether a mode was kept, and paying its trophies up to the
                     number of times a day it pays</td>
                 </tr>
                 <tr>
                   <th scope="row">In-app messages</th>
-                  <td>Telling you about updates, offers and anything about your account, and seeing, in anonymous
+                  <td data-label="What we use it for">Telling you about updates, offers and anything about your account, and seeing, in anonymous
                     totals, whether a message was useful</td>
                 </tr>
                 <tr>
                   <th scope="row">How you heard about ByeFeed</th>
-                  <td>Understanding, from totals, how people discover ByeFeed, measuring which ways of telling people
+                  <td data-label="What we use it for">Understanding, from totals, how people discover ByeFeed, measuring which ways of telling people
                     about it work, and deciding where to focus our efforts and what to improve</td>
                 </tr>
                 <tr>
                   <th scope="row">On-phone blocking checks and usage time</th>
-                  <td>Enforcing your blocks and limits and showing your own statistics</td>
+                  <td data-label="What we use it for">Enforcing your blocks and limits and showing your own statistics</td>
                 </tr>
                 <tr>
                   <th scope="row">Support emails and problem reports</th>
-                  <td>Answering you and fixing problems</td>
+                  <td data-label="What we use it for">Answering you and fixing problems</td>
                 </tr>
               </tbody>
             </table>
@@ -852,7 +862,7 @@
         </section>
 
         <section id="retention" aria-labelledby="h-retention">
-          <h2 id="h-retention">9. How long it is kept</h2>
+          <h2 id="h-retention"><span class="num">9<span class="sr-only">.</span></span> <span>How long it is kept</span></h2>
           <ul>
             <li><strong>Email and Google accounts</strong>, with their backup, purchase and redemption records: until
               you delete the account.</li>
@@ -897,7 +907,7 @@
         </section>
 
         <section id="deletion" aria-labelledby="h-deletion">
-          <h2 id="h-deletion">10. Account and data deletion</h2>
+          <h2 id="h-deletion"><span class="num">10<span class="sr-only">.</span></span> <span>Account and data deletion</span></h2>
           <p>You can delete your account yourself, inside the app, at any time:</p>
           <ul>
             <li><strong>Email or Google account:</strong> <span class="ui">Settings</span> &rarr; your email address
@@ -935,7 +945,7 @@
         </section>
 
         <section id="access" aria-labelledby="h-access">
-          <h2 id="h-access">11. Who can access your data</h2>
+          <h2 id="h-access"><span class="num">11<span class="sr-only">.</span></span> <span>Who can access your data</span></h2>
           <ul>
             <li><strong>You</strong>, through the app. The database only lets a signed-in account read and write its own
               backup.</li>
@@ -956,7 +966,7 @@
         </section>
 
         <section id="third-parties" aria-labelledby="h-third-parties">
-          <h2 id="h-third-parties">12. Third-party technologies and services</h2>
+          <h2 id="h-third-parties"><span class="num">12<span class="sr-only">.</span></span> <span>Third-party technologies and services</span></h2>
           <p>ByeFeed uses a small number of outside services. Each receives only what it needs to do its job:</p>
           <div class="table-wrap" tabindex="0" role="region" aria-label="Third-party services">
             <table>
@@ -970,49 +980,49 @@
               <tbody>
                 <tr>
                   <th scope="row">Supabase</th>
-                  <td>Accounts and sign-in, the PostgreSQL database, and the server functions that verify purchases and
+                  <td data-label="What it does for ByeFeed">Accounts and sign-in, the PostgreSQL database, and the server functions that verify purchases and
                     receive Google Play updates</td>
-                  <td>Account ID, email address, password hash, Google sign-in details, your cloud backup, purchase and
+                  <td data-label="What it may process">Account ID, email address, password hash, Google sign-in details, your cloud backup, purchase and
                     redemption records, usernames, leaderboard entries, pacts, mode runs and trophies,
                     installation IDs and pact fingerprints, message requests and events, and connection information such as IP addresses</td>
                 </tr>
                 <tr>
                   <th scope="row">Google Sign-In</th>
-                  <td>Lets you sign in with your Google account, using the account picker on your phone</td>
-                  <td>Your Google account&rsquo;s email address and basic profile, and the sign-in token. Covered by <a
+                  <td data-label="What it does for ByeFeed">Lets you sign in with your Google account, using the account picker on your phone</td>
+                  <td data-label="What it may process">Your Google account&rsquo;s email address and basic profile, and the sign-in token. Covered by <a
                       href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a></td>
                 </tr>
                 <tr>
                   <th scope="row">Google Play Billing and the Google Play Developer API</th>
-                  <td>Takes payments and runs subscriptions. Our server asks Google Play whether a purchase is genuine,
+                  <td data-label="What it does for ByeFeed">Takes payments and runs subscriptions. Our server asks Google Play whether a purchase is genuine,
                     and Google Play tells our server about renewals, cancellations and refunds</td>
-                  <td>Google handles your payment details. We exchange the purchase token and product with Google, and
+                  <td data-label="What it may process">Google handles your payment details. We exchange the purchase token and product with Google, and
                     the app gives Google Play your Account ID with each purchase so Google can link the purchase to your
                     account</td>
                 </tr>
                 <tr>
                   <th scope="row">Google Play and Android</th>
-                  <td>Distribute and update the app, and may send crash reports if you allow it</td>
-                  <td>As described by Google; see <a href="#technical">section 6</a></td>
+                  <td data-label="What it does for ByeFeed">Distribute and update the app, and may send crash reports if you allow it</td>
+                  <td data-label="What it may process">As described by Google; see <a href="#technical">section 6</a></td>
                 </tr>
                 <tr>
                   <th scope="row">Google Workspace (email)</th>
-                  <td>Delivers the 6-digit codes we email you for sign-up, password reset and email changes</td>
-                  <td>Your email address and the email it delivers</td>
+                  <td data-label="What it does for ByeFeed">Delivers the 6-digit codes we email you for sign-up, password reset and email changes</td>
+                  <td data-label="What it may process">Your email address and the email it delivers</td>
                 </tr>
                 <tr>
                   <th scope="row">GitHub (GitHub Pages)</th>
-                  <td>Hosts this website, byefeed.app</td>
-                  <td>Standard web request information, such as IP address and browser type. Covered by <a
+                  <td data-label="What it does for ByeFeed">Hosts this website, byefeed.app</td>
+                  <td data-label="What it may process">Standard web request information, such as IP address and browser type. Covered by <a
                       href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s
                       Privacy Statement</a></td>
                 </tr>
                 <tr>
                   <th scope="row">GitHub and jsDelivr (adult sites list)</th>
-                  <td>Serve the public list of adult sites (HaGeZi&rsquo;s NSFW list) that the app downloads about once
+                  <td data-label="What it does for ByeFeed">Serve the public list of adult sites (HaGeZi&rsquo;s NSFW list) that the app downloads about once
                     a week, only while a blocking group has Adult websites switched on. The app tries GitHub first and
                     jsDelivr if GitHub can&rsquo;t be reached</td>
-                  <td>Standard web request information, such as IP address. The request carries nothing about you or
+                  <td data-label="What it may process">Standard web request information, such as IP address. The request carries nothing about you or
                     your blocking groups, and the list is checked on your phone. Covered by <a
                       href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s
                       Privacy Statement</a> and <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr&rsquo;s
@@ -1032,14 +1042,14 @@
         </section>
 
         <section id="no-selling" aria-labelledby="h-no-selling">
-          <h2 id="h-no-selling">13. No selling, renting or advertising</h2>
+          <h2 id="h-no-selling"><span class="num">13<span class="sr-only">.</span></span> <span>No selling, renting or advertising</span></h2>
           <p>We don&rsquo;t sell, rent or trade personal data. We don&rsquo;t share it with anyone for advertising or
             marketing. There is no advertising in ByeFeed and no advertising identifier is collected. ByeFeed is paid
             for by Pro, not by your data.</p>
         </section>
 
         <section id="does-not" aria-labelledby="h-does-not">
-          <h2 id="h-does-not">14. What ByeFeed does not do</h2>
+          <h2 id="h-does-not"><span class="num">14<span class="sr-only">.</span></span> <span>What ByeFeed does not do</span></h2>
           <ul>
             <li>It doesn&rsquo;t show ads or include any advertising SDK.</li>
             <li>It doesn&rsquo;t include analytics, tracking or crash-reporting SDKs.</li>
@@ -1059,7 +1069,7 @@
         </section>
 
         <section id="permissions" aria-labelledby="h-permissions">
-          <h2 id="h-permissions">15. App permissions</h2>
+          <h2 id="h-permissions"><span class="num">15<span class="sr-only">.</span></span> <span>App permissions</span></h2>
           <p>ByeFeed is a blocker, so it asks for some powerful permissions. Each is asked for when a feature you are
             using needs it, and the app tells you whether that feature needs it or just works better with it. This is
             every permission the app declares:</p>
@@ -1075,84 +1085,84 @@
               <tbody>
                 <tr>
                   <th scope="row">Accessibility service</th>
-                  <td>Detecting the triggers you set (a blocked app opening, a blocked website or keyword in your
+                  <td data-label="What ByeFeed uses it for">Detecting the triggers you set (a blocked app opening, a blocked website or keyword in your
                     browser, a short-form feed you switched off) and showing the block screen. <a href="#detection">How
                       it works</a></td>
-                  <td>Yes, for blocking. You turn it on yourself after a separate notice</td>
+                  <td data-label="Needed?">Yes, for blocking. You turn it on yourself after a separate notice</td>
                 </tr>
                 <tr>
                   <th scope="row">Usage access</th>
-                  <td>Measuring time in each app for your statistics, and recognising the app in front of you more
+                  <td data-label="What ByeFeed uses it for">Measuring time in each app for your statistics, and recognising the app in front of you more
                     reliably</td>
-                  <td>For statistics. Blocking works without it</td>
+                  <td data-label="Needed?">For statistics. Blocking works without it</td>
                 </tr>
                 <tr>
                   <th scope="row">Display over other apps</th>
-                  <td>Showing the block screen, session prompts and the session timer on top of other apps</td>
-                  <td>Yes</td>
+                  <td data-label="What ByeFeed uses it for">Showing the block screen, session prompts and the session timer on top of other apps</td>
+                  <td data-label="Needed?">Yes</td>
                 </tr>
                 <tr>
                   <th scope="row">Foreground service</th>
-                  <td>Keeping blocking running in the background, with the ongoing notification Android requires</td>
-                  <td>Yes</td>
+                  <td data-label="What ByeFeed uses it for">Keeping blocking running in the background, with the ongoing notification Android requires</td>
+                  <td data-label="Needed?">Yes</td>
                 </tr>
                 <tr>
                   <th scope="row">Notifications</th>
-                  <td>The &ldquo;blocking is on&rdquo; notification, time left in a session, blocking paused,
+                  <td data-label="What ByeFeed uses it for">The &ldquo;blocking is on&rdquo; notification, time left in a session, blocking paused,
                     reminders about missing permissions, and your progress: your streak, the weekly
                     recap, the evening before a rest day, a new achievement, how a pact or mode is going, and
                     how often ByeFeed stepped in today or that it is still on. Your phone decides which one to
                     show, once a day at most for these, and they never name what you blocked. They are all made
                     on your phone; none is sent from our
                     servers. Each can be switched off in your phone&rsquo;s settings</td>
-                  <td>Optional</td>
+                  <td data-label="Needed?">Optional</td>
                 </tr>
                 <tr>
                   <th scope="row">Ignore battery optimisation</th>
-                  <td>Stopping Android from shutting down blocking in the background</td>
-                  <td>Optional, recommended</td>
+                  <td data-label="What ByeFeed uses it for">Stopping Android from shutting down blocking in the background</td>
+                  <td data-label="Needed?">Optional, recommended</td>
                 </tr>
                 <tr>
                   <th scope="row">Run at startup</th>
-                  <td>Starting blocking again after your phone restarts or the app updates</td>
-                  <td>Granted automatically</td>
+                  <td data-label="What ByeFeed uses it for">Starting blocking again after your phone restarts or the app updates</td>
+                  <td data-label="Needed?">Granted automatically</td>
                 </tr>
                 <tr>
                   <th scope="row">Device admin</th>
-                  <td>Only for <span class="ui">Prevent Uninstall</span>: stopping ByeFeed being uninstalled while that
+                  <td data-label="What ByeFeed uses it for">Only for <span class="ui">Prevent Uninstall</span>: stopping ByeFeed being uninstalled while that
                     setting is on. It declares no other device-admin powers</td>
-                  <td>Optional, off unless you turn it on</td>
+                  <td data-label="Needed?">Optional, off unless you turn it on</td>
                 </tr>
                 <tr>
                   <th scope="row">Internet and network state</th>
-                  <td>Signing in, backing up, verifying purchases, redeeming codes, fetching in-app messages and
+                  <td data-label="What ByeFeed uses it for">Signing in, backing up, verifying purchases, redeeming codes, fetching in-app messages and
                     reporting their events, using the leaderboard, pacts and modes, downloading adult-site lists, and
                     retrying a backup when your connection comes back
                   </td>
-                  <td>Granted automatically</td>
+                  <td data-label="Needed?">Granted automatically</td>
                 </tr>
                 <tr>
                   <th scope="row">Google Play billing</th>
-                  <td>Buying Pro and paid PIN recovery</td>
-                  <td>Granted automatically</td>
+                  <td data-label="What ByeFeed uses it for">Buying Pro and paid PIN recovery</td>
+                  <td data-label="Needed?">Granted automatically</td>
                 </tr>
                 <tr>
                   <th scope="row">Visibility of launchable apps</th>
-                  <td>Listing the apps on your phone that have a launcher icon, so you can pick which to block. ByeFeed
+                  <td data-label="What ByeFeed uses it for">Listing the apps on your phone that have a launcher icon, so you can pick which to block. ByeFeed
                     doesn&rsquo;t request access to the full list of installed packages</td>
-                  <td>Granted automatically</td>
+                  <td data-label="Needed?">Granted automatically</td>
                 </tr>
                 <tr>
                   <th scope="row">Biometric and fingerprint</th>
-                  <td>Added automatically by Android&rsquo;s Credential Manager library, which Google sign-in uses.
+                  <td data-label="What ByeFeed uses it for">Added automatically by Android&rsquo;s Credential Manager library, which Google sign-in uses.
                     ByeFeed itself never shows a fingerprint or face prompt and never uses your biometric data</td>
-                  <td>Not used by ByeFeed</td>
+                  <td data-label="Needed?">Not used by ByeFeed</td>
                 </tr>
                 <tr>
                   <th scope="row">Internal app permission</th>
-                  <td>Created automatically by an Android support library so ByeFeed&rsquo;s own components can signal
+                  <td data-label="What ByeFeed uses it for">Created automatically by an Android support library so ByeFeed&rsquo;s own components can signal
                     each other privately. Only ByeFeed holds it, and it gives no access to your data</td>
-                  <td>Granted automatically</td>
+                  <td data-label="Needed?">Granted automatically</td>
                 </tr>
               </tbody>
             </table>
@@ -1164,7 +1174,7 @@
         </section>
 
         <section id="security" aria-labelledby="h-security">
-          <h2 id="h-security">16. Security</h2>
+          <h2 id="h-security"><span class="num">16<span class="sr-only">.</span></span> <span>Security</span></h2>
           <ul>
             <li><strong>Encryption.</strong> Everything the app sends to our backend travels over HTTPS (TLS). Supabase
               encrypts the database at rest.</li>
@@ -1190,7 +1200,7 @@
         </section>
 
         <section id="backups" aria-labelledby="h-backups">
-          <h2 id="h-backups">17. Backups</h2>
+          <h2 id="h-backups"><span class="num">17<span class="sr-only">.</span></span> <span>Backups</span></h2>
           <p>&ldquo;Backup&rdquo; means two different things here:</p>
           <ul>
             <li><strong>Cloud backup</strong> is the app feature: the copy of your ByeFeed setup kept with your account
@@ -1212,7 +1222,7 @@
         </section>
 
         <section id="payments" aria-labelledby="h-payments">
-          <h2 id="h-payments">18. Payments and refunds</h2>
+          <h2 id="h-payments"><span class="num">18<span class="sr-only">.</span></span> <span>Payments and refunds</span></h2>
           <h3>Who processes payments</h3>
           <p>ByeFeed Pro and paid PIN recovery are sold only through <strong>Google Play</strong>, using Google Play
             Billing. There is no other
@@ -1274,7 +1284,7 @@
         </section>
 
         <section id="support" aria-labelledby="h-support">
-          <h2 id="h-support">19. Support and diagnostics</h2>
+          <h2 id="h-support"><span class="num">19<span class="sr-only">.</span></span> <span>Support and diagnostics</span></h2>
           <h3>Contacting support</h3>
           <p>Email <a href="mailto:support@brosdolz.com">support@brosdolz.com</a>. Include what is needed to help you: a
             description of the problem, your phone model and Android version, and for account or purchase questions, the
@@ -1304,7 +1314,7 @@
         </section>
 
         <section id="rights" aria-labelledby="h-rights">
-          <h2 id="h-rights">20. Your rights and requests</h2>
+          <h2 id="h-rights"><span class="num">20<span class="sr-only">.</span></span> <span>Your rights and requests</span></h2>
           <p>Depending on where you live, you may have the right to access the personal data we hold about you, correct
             it, delete it, receive a copy of it, object to or restrict how we use it, and complain to your local data
             protection authority.</p>
@@ -1327,14 +1337,14 @@
         </section>
 
         <section id="children" aria-labelledby="h-children">
-          <h2 id="h-children">21. Children</h2>
+          <h2 id="h-children"><span class="num">21<span class="sr-only">.</span></span> <span>Children</span></h2>
           <p>ByeFeed is intended for a general audience. Content ratings on Google Play vary by region. If you are a
             parent or guardian with questions about a child&rsquo;s personal data, or want to request its deletion,
             email <a href="mailto:support@brosdolz.com">support@brosdolz.com</a>.</p>
         </section>
 
         <section id="international" aria-labelledby="h-international">
-          <h2 id="h-international">22. Where data is processed</h2>
+          <h2 id="h-international"><span class="num">22<span class="sr-only">.</span></span> <span>Where data is processed</span></h2>
           <p>Bros Dolz LLC is based in the United States. ByeFeed&rsquo;s accounts and database are hosted by Supabase
             in its East US (Ohio) region, <code>us-east-2</code>, in the United States. If you use ByeFeed from another
             country, your account data is transferred to and stored in the United States. Google and GitHub may
@@ -1342,26 +1352,26 @@
         </section>
 
         <section id="changes" aria-labelledby="h-changes">
-          <h2 id="h-changes">23. Changes to this policy</h2>
+          <h2 id="h-changes"><span class="num">23<span class="sr-only">.</span></span> <span>Changes to this policy</span></h2>
           <p>We may update this policy as ByeFeed changes. The &ldquo;Last updated&rdquo; date at the top shows when it
             last changed.</p>
         </section>
 
         <section id="ai" aria-labelledby="h-ai">
-          <h2 id="h-ai">24. AI disclosure</h2>
+          <h2 id="h-ai"><span class="num">24<span class="sr-only">.</span></span> <span>AI disclosure</span></h2>
           <p>ByeFeed was built with the help of AI-assisted development tools. This does not change what data the app
             collects or how it is handled; those practices are described above.</p>
         </section>
 
         <section id="contact" aria-labelledby="h-contact">
-          <h2 id="h-contact">25. Contact</h2>
+          <h2 id="h-contact"><span class="num">25<span class="sr-only">.</span></span> <span>Contact</span></h2>
           <p>Questions, requests or concerns about privacy: <a
               href="mailto:support@brosdolz.com">support@brosdolz.com</a>.</p>
           <p>By post: Bros Dolz LLC, 418 Broadway Ste N, Albany, NY 12207-2922, United States.</p>
         </section>
 
         <section id="ios" aria-labelledby="h-ios">
-          <h2 id="h-ios">26. ByeFeed on iPhone and iPad</h2>
+          <h2 id="h-ios"><span class="num">26<span class="sr-only">.</span></span> <span>ByeFeed on iPhone and iPad</span></h2>
           <p>ByeFeed asks for permission to use Apple&rsquo;s Screen Time controls. Your blocking selections,
             browsing history, and Screen Time usage report stay on your device. The iPhone and iPad app keeps your
             blocking setup on the device. You can revoke Screen Time access in your device settings.</p>

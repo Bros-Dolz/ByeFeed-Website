@@ -99,6 +99,25 @@
     else if (narrow.addListener) narrow.addListener(onResize);
   }
 
+  // Marks the part being read.
+  if (toc && "IntersectionObserver" in window) {
+    var links = {};
+    [].forEach.call(toc.querySelectorAll('a[href^="#"]'), function (l) { links[l.getAttribute("href").slice(1)] = l; });
+    var current = null;
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var l = links[en.target.id];
+        if (!en.isIntersecting || !l || l === current) return;
+        if (current) current.removeAttribute("aria-current");
+        l.setAttribute("aria-current", "true");
+        current = l;
+        // Keep it in view inside the list, without moving the page.
+        if (toc.scrollHeight > toc.clientHeight) toc.scrollTop = l.offsetTop - toc.clientHeight / 2;
+      });
+    }, { rootMargin: "-20% 0px -75% 0px" });
+    for (var id in links) { var target = document.getElementById(id); if (target) spy.observe(target); }
+  }
+
   // ---- Footer year ---------------------------------------------------------
   var year = String(new Date().getFullYear());
   var years = document.querySelectorAll("[data-year]");

@@ -34,6 +34,7 @@
   <meta name="twitter:image" content="https://byefeed.app/assets/img/og-image.png">
   <script>(function () { var d = document.documentElement, t = null; d.classList.add("js"); try { t = localStorage.getItem("bf-theme") } catch (e) { } if (t !== "light" && t !== "dark") t = "light"; d.setAttribute("data-theme", t) })();</script>
   <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/delete-account.js" defer></script>
 </head>
 
 <body>
@@ -93,104 +94,67 @@
     </div>
   </header>
   <main id="main">
-    <div class="page-head">
-      <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="../index.html">Home</a></li>
-            <li><span aria-current="page">Delete your account</span></li>
-          </ol>
-        </nav>
-        <h1>Delete your account</h1>
-        <p class="lead">How to delete your ByeFeed account and the data linked to it, for every way of signing in, what
-          to do if you can&rsquo;t open the app, and exactly what happens afterwards.</p>
-        <p class="meta">Last updated: 13 December 2026</p>
+    <div class="page-hero field">
+      <div class="wrap page-hero-grid">
+        <div>
+          <h1>Delete your account</h1>
+          <p class="lead">You can do it yourself, inside the app. It is immediate and permanent.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="#quick">Show me how</a><a class="btn btn-outline" href="#by-email">I can&rsquo;t use the app</a></div>
+          <p class="meta">Last updated: 30 December 2026</p>
+        </div>
+        <span class="page-hero-icon"><img src="../assets/icons/trash.svg" width="220" height="220" alt=""></span>
       </div>
     </div>
 
-    <div class="wrap doc-layout">
-      <details class="toc" open>
-        <summary>On this page</summary>
-        <nav aria-label="Delete account sections">
-          <ol>
-            <li><a href="#quick">The short version</a></li>
-            <li><a href="#check">Do you have an account?</a></li>
-            <li><a href="#email">Email and password accounts</a></li>
-            <li><a href="#google">Google accounts</a></li>
-            <li><a href="#codes">Verification codes</a></li>
-            <li><a href="#no-email">Accounts with no email</a></li>
-            <li><a href="#by-email">Can&rsquo;t use the app? Ask us</a></li>
-            <li><a href="#what-happens">What deletion removes</a></li>
-            <li><a href="#uninstall">Uninstalling is not deleting</a></li>
-          </ol>
-        </nav>
-      </details>
-
-      <article class="doc">
-
-        <section id="quick" aria-labelledby="h-quick">
-          <h2 id="h-quick">The short version</h2>
-          <div class="callout">
-            <span class="callout-title">Delete it from inside the app</span>
-            <p>Open ByeFeed &rarr; <span class="ui">Settings</span> &rarr; tap the row under
-              <strong>Account</strong> &rarr; <span class="ui">Delete account</span>.</p>
-            <p>If Settings shows <span class="ui">Account with no email</span> instead, tap it and choose <span
-                class="ui">Clear data</span>.</p>
-            <p>Account deletion takes effect once the server confirms it and removes any cloud backup tied to the
+    <section class="band wrap" id="quick" aria-labelledby="h-quick">
+      <h2 class="big-title" id="h-quick">Three taps, then confirm.</h2>
+      <ol class="path">
+          <li>
+            <div class="device"><div class="shot-box"><img class="shot" src="../assets/img/screens/settings.webp" width="640" height="1408" alt="ByeFeed Settings, with your email address under Account." loading="lazy"><i class="tap" style="--y:21.3%"></i></div></div>
+            <p><span class="num" aria-hidden="true">1</span><span>Open <b>Settings</b> and tap your email under <b>Account</b>.</span></p>
+          </li>
+          <li>
+            <div class="device"><div class="shot-box"><img class="shot" src="../assets/img/screens/account.webp" width="640" height="1408" alt="The Account page, with Delete account at the end." loading="lazy"><i class="tap" style="--y:53.3%"></i></div></div>
+            <p><span class="num" aria-hidden="true">2</span><span>Tap <b>Delete account</b>.</span></p>
+          </li>
+          <li>
+            <div class="device"><div class="shot-box"><img class="shot" src="../assets/img/screens/delete.webp" width="640" height="1408" alt="The question Delete your account?, with a Continue button." loading="lazy"><i class="tap" style="--y:69.6%;--x:9.5%"></i></div></div>
+            <p><span class="num" aria-hidden="true">3</span><span>Tap <b>Continue</b>, then confirm your email.</span></p>
+          </li>
+      </ol>
+      <div class="side-notes">
+        <div class="note"><img class="duo-l" src="../assets/icons/calendar.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/calendar_dark.svg" width="44" height="44" alt=""><div><h3>Cancel your subscription too</h3><p>Account deletion takes effect once the server confirms it and removes any cloud backup tied to the
               account. Cancel subscriptions separately in <a href="https://apps.apple.com/account/subscriptions">Apple
-              Subscriptions</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>.</p>
-            <p>On iPhone or iPad, if your account has Sign in with Apple linked, confirm with Apple during deletion
+              Subscriptions</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>.</p></div></div>
+        <div class="note"><img class="duo-l" src="../assets/icons/phone.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/phone_dark.svg" width="44" height="44" alt=""><div><h3>On iPhone or iPad</h3><p>On iPhone or iPad, if your account has Sign in with Apple linked, confirm with Apple during deletion
               so ByeFeed can remove its access. If you choose <span class="ui">Delete without Apple confirmation</span>,
               open device <span class="ui">Settings</span>, tap your name, then tap <span class="ui">Sign in with Apple</span>.
-              Select ByeFeed, tap <span class="ui">Delete</span>, then <span class="ui">Stop Using</span>.</p>
+              Select ByeFeed, tap <span class="ui">Delete</span>, then <span class="ui">Stop Using</span>.</p></div></div>
+      </div>
+    </section>
+
+    <section class="band band-tight wrap" id="check" aria-labelledby="h-check">
+      <h2 class="big-title" id="h-check">What does Settings show you?</h2>
+      <p class="lede">Look under <strong>Account</strong> and pick the row you see.</p>
+      <div class="chooser">
+        <div class="chooser-tabs" role="tablist" aria-label="What Settings shows under Account">
+          <button type="button" role="tab" id="tab-email" aria-controls="panel-email" aria-selected="false"><img class="duo-l" src="../assets/icons/profile.svg" width="40" height="40" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="40" height="40" alt=""><span><b>jo*****e@g***l.com</b><small>Your email address</small></span></button>
+          <button type="button" role="tab" id="tab-none" aria-controls="panel-none" aria-selected="false"><img class="duo-l" src="../assets/icons/key.svg" width="40" height="40" alt=""><img class="duo-d" src="../assets/icons/key_dark.svg" width="40" height="40" alt=""><span><b>Account with no email</b><small>From an unlock code</small></span></button>
+          <button type="button" role="tab" id="tab-out" aria-controls="panel-out" aria-selected="false"><img class="duo-l" src="../assets/icons/profile.svg" width="40" height="40" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="40" height="40" alt=""><span><b>Sign in</b><small>Not signed in</small></span></button>
+        </div>
+        <div class="chooser-panel" id="panel-email">
+          <h3 class="panel-title">Your email address</h3>
+          <p>You <strong>have an account and are signed in</strong>. Your email address is shown partly hidden. Tap it to open the account page, then follow the steps for the way you signed up.</p>
+          <div class="two-ways">
+            <section id="email" aria-labelledby="h-email"><h4 id="h-email">Email and password accounts</h4>
+            <p>For an account you created with an email address and password:</p> <ol class="steps-list"> <li>Open ByeFeed and go to <span class="ui">Settings</span>.</li> <li>Under <strong>Account</strong>, tap your email address.</li> <li>Tap <span class="ui">Delete account</span>.</li> <li>If you have a PIN protecting account deletion, enter it.</li> <li>Read <strong>Delete your account?</strong>, which lists what will be lost, and tap <span class="ui">Continue</span>.</li> <li>Under <strong>Confirm your email</strong>, type the full email address on the account.</li> <li>Type the word <strong>goodbye</strong> and tap <span class="ui">Delete account</span>.</li> </ol> <p>The account is deleted at once, and ByeFeed on your phone is reset to a fresh install.</p> <p class="muted"><strong>Not signed in?</strong> Go to <span class="ui">Settings</span> &rarr; <span class="ui">Sign in</span> and sign in with your email and password first. Forgotten the password? Tap <span class="ui">Forgot password?</span>: we email you a 6-digit code, valid for 15 minutes, and you choose a new password in the app. Can&rsquo;t get into the email account at all? <a href="#by-email">Ask us</a>. </p></section>
+            <section id="google" aria-labelledby="h-google"><h4 id="h-google">Google accounts</h4>
+            <p>For an account you created with <span class="ui">Continue with Google</span>, the steps are the same:</p> <ol class="steps-list"> <li>Open ByeFeed and go to <span class="ui">Settings</span>.</li> <li>Under <strong>Account</strong>, tap your email address.</li> <li>Tap <span class="ui">Delete account</span>, and enter your PIN if asked.</li> <li>Read <strong>Delete your account?</strong> and tap <span class="ui">Continue</span>.</li> <li>Under <strong>Confirm your email</strong>, type your Google account&rsquo;s full email address.</li> <li>Type <strong>goodbye</strong> and tap <span class="ui">Delete account</span>.</li> </ol> <p class="muted"><strong>Not signed in?</strong> Go to <span class="ui">Settings</span> &rarr; <span class="ui">Sign in</span> &rarr; <span class="ui">Continue with Google</span> and pick the same Google account first.</p> <p>Deleting your ByeFeed account doesn&rsquo;t change your Google account. To remove ByeFeed from the list of apps connected to your Google account as well, visit <a href="https://myaccount.google.com/connections">your Google account&rsquo;s connections page</a>.</p></section>
           </div>
-        </section>
-
-        <section id="check" aria-labelledby="h-check">
-          <h2 id="h-check">Do you have an account?</h2>
-          <p>ByeFeed works without an account, so it is worth checking first. Four things are easy to mix up:</p>
-          <ul>
-            <li><strong>Having the app installed</strong> does not create an account or cloud backup by itself.
-              The app can still request in-app messages and send message events; providers may keep connection logs.</li>
-            <li><strong>Having data on your phone.</strong> Your block groups, settings and statistics live in the
-              app&rsquo;s private storage on your phone, whether or not you have an account. Uninstalling the app or
-              clearing its data removes them. This data is not an account.</li>
-            <li><strong>Being signed in</strong> means the app on this phone is connected to an account. You can only be
-              signed in to an account that exists.</li>
-            <li><strong>Having an account</strong> means a record exists on our servers, identified by an
-              <strong>Account ID</strong> and holding your cloud backup. One is created only when you create an account
-              with email and password, sign in with Google, or redeem an unlock code while signed out. Choosing <span
-                class="ui">Continue without an account</span> during setup creates nothing.</li>
-          </ul>
-
-          <h3>What Settings &rarr; Account shows</h3>
-          <p>Open ByeFeed, go to <span class="ui">Settings</span> and look under <strong>Account</strong>. You will see
-            one of these three rows:</p>
-
-          <div class="state-grid">
-            <div class="card state">
-              <p class="state-label">1 &middot; Not signed in</p>
-              <div class="row-mock" role="img" aria-label="Settings row: Sign in.">
-                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
-                <span class="row-title" aria-hidden="true">Sign in</span>
-              </div>
-              <p>You are <strong>not signed in on this phone</strong>. If you have never created an account or signed in
-                with Google or redeemed an unlock code, you have no account records to delete. Provider connection
-                logs are covered by the <a href="../privacy/index.html#retention">Privacy Policy</a>. To remove
-                ByeFeed&rsquo;s data from your phone, uninstall the app or clear its data in Android&rsquo;s settings.
-              </p>
-              <p class="muted">Signed in before, on this phone or another one? That account still exists. Sign in and
-                follow the steps for <a href="#email">email</a> or <a href="#google">Google</a> accounts, or <a
-                  href="#by-email">ask us</a>.</p>
-            </div>
-
-            <div class="card state">
-              <p class="state-label">2 &middot; Account with no email</p>
-              <div class="row-mock" role="img" aria-label="Settings row: Account with no email.">
-                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
-                <span class="row-title" aria-hidden="true">Account with no email</span>
-              </div>
-              <p>You <strong>have an account</strong>, one with no email address or password on it. It was created when
+        </div>
+        <div class="chooser-panel" id="panel-none">
+          <h3 class="panel-title">Account with no email</h3>
+          <p>You <strong>have an account</strong>, one with no email address or password on it. It was created when
                 you redeemed an unlock code while signed out, and it holds a cloud backup of your setup. Tap the row to
                 open its account page, which shows its <strong>Account ID</strong>:</p>
               <div class="row-mock" role="img"
@@ -202,97 +166,11 @@
               </div>
               <p>(That ID is an example; yours is different.) Tap the row to copy it, and quote it if you ask us to
                 delete your data. Follow <a href="#no-email">Accounts with no email</a>.</p>
-            </div>
-
-            <div class="card state">
-              <p class="state-label">3 &middot; Email or Google account</p>
-              <div class="row-mock" role="img" aria-label="Settings row: your email address, partly hidden.">
-                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
-                <span class="row-title" aria-hidden="true">jo*****e@g***l.com</span>
-              </div>
-              <p>You <strong>have an account and are signed in</strong>. Your email address is shown partly hidden. Tap
-                it to open the account page, and follow the <a href="#email">email and password</a> or <a
-                  href="#google">Google</a> steps below. An email and password account also offers <span
-                  class="ui">Change email</span> and <span class="ui">Change password</span>; a Google account offers
-                only <span class="ui">Delete account</span>.</p>
-            </div>
-          </div>
-
-          <h3>About the Account ID</h3>
-          <p>Every ByeFeed account is identified by an <strong>Account ID</strong>, a random code created with the
-            account (technically a UUID from our authentication service). &ldquo;Account ID&rdquo; is the only name the
-            app uses for it; ByeFeed doesn&rsquo;t show a &ldquo;UID&rdquo; or &ldquo;user ID&rdquo;.</p>
-          <ul>
-            <li>The app shows the Account ID <strong>only for accounts with no email address</strong>, because for those
-              it is the one way to tell us which account is yours.</li>
-            <li><strong>Email and Google accounts</strong> are identified by their email address instead, so their
-              account page doesn&rsquo;t show an Account ID. Not seeing one doesn&rsquo;t mean you have no account.</li>
-            <li>If Settings shows <span class="ui">Sign in</span>, you are not signed in to any account on this phone,
-              so there is no Account ID to show.</li>
-          </ul>
-        </section>
-
-        <section id="email" aria-labelledby="h-email">
-          <h2 id="h-email">Email and password accounts</h2>
-          <p>For an account you created with an email address and password (its account page also offers <span
-              class="ui">Change email</span> and <span class="ui">Change password</span>):</p>
-          <ol class="steps-list">
-            <li>Open ByeFeed and go to <span class="ui">Settings</span>.</li>
-            <li>Under <strong>Account</strong>, tap your email address.</li>
-            <li>Tap <span class="ui">Delete account</span>.</li>
-            <li>If you have a PIN protecting account deletion, enter it.</li>
-            <li>Read <strong>Delete your account?</strong>, which lists what will be lost, and tap <span
-                class="ui">Continue</span>.</li>
-            <li>Under <strong>Confirm your email</strong>, type the full email address on the account.</li>
-            <li>Type the word <strong>goodbye</strong> and tap <span class="ui">Delete account</span>.</li>
-          </ol>
-          <p>The account is deleted at once, and ByeFeed on your phone is reset to a fresh install.</p>
-          <p class="muted"><strong>Not signed in?</strong> Go to <span class="ui">Settings</span> &rarr; <span
-              class="ui">Sign in</span> and sign in with your email and password first. Forgotten the password? Tap
-            <span class="ui">Forgot password?</span>: we email you a 6-digit code, valid for 15 minutes, and you choose
-            a new password in the app. Can&rsquo;t get into the email account at all? <a href="#by-email">Ask us</a>.
-          </p>
-        </section>
-
-        <section id="google" aria-labelledby="h-google">
-          <h2 id="h-google">Google accounts</h2>
-          <p>For an account you created with <span class="ui">Continue with Google</span> (its account page offers only
-            <span class="ui">Delete account</span>), the steps are the same:</p>
-          <ol class="steps-list">
-            <li>Open ByeFeed and go to <span class="ui">Settings</span>.</li>
-            <li>Under <strong>Account</strong>, tap your email address.</li>
-            <li>Tap <span class="ui">Delete account</span>, and enter your PIN if asked.</li>
-            <li>Read <strong>Delete your account?</strong> and tap <span class="ui">Continue</span>.</li>
-            <li>Under <strong>Confirm your email</strong>, type your Google account&rsquo;s full email address.</li>
-            <li>Type <strong>goodbye</strong> and tap <span class="ui">Delete account</span>.</li>
-          </ol>
-          <p class="muted"><strong>Not signed in?</strong> Go to <span class="ui">Settings</span> &rarr; <span
-              class="ui">Sign in</span> &rarr; <span class="ui">Continue with Google</span> and pick the same Google
-            account first.</p>
-          <p>Deleting your ByeFeed account doesn&rsquo;t change your Google account. To remove ByeFeed from the list of
-            apps connected to your Google account as well, visit <a href="https://myaccount.google.com/connections">your
-              Google account&rsquo;s connections page</a>.</p>
-        </section>
-
-        <section id="codes" aria-labelledby="h-codes">
-          <h2 id="h-codes">Verification codes</h2>
-          <p>ByeFeed has no passwordless or code-only sign-in. The 6-digit codes we email are used only to:</p>
-          <ul>
-            <li>confirm a new account created with email and password,</li>
-            <li>reset a forgotten password, and</li>
-            <li>confirm a change of email address.</li>
-          </ul>
-          <p>So an account you confirmed with a code is an <strong>email and password account</strong>. Delete it with
-            the <a href="#email">steps above</a>. If you don&rsquo;t know the password, use <span class="ui">Forgot
-              password?</span> to get a code and set a new one first. Codes expire after 15 minutes.</p>
-        </section>
-
-        <section id="no-email" aria-labelledby="h-no-email">
-          <h2 id="h-no-email">Accounts with no email</h2>
+          <section id="no-email" aria-labelledby="h-no-email"><h4 class="sr-only" id="h-no-email">Delete an account with no email</h4>
           <p>An account with no email address exists only if you redeemed an unlock code while signed out. You can
             delete it in two ways.</p>
 
-          <h3>Option 1: Clear data (fastest)</h3>
+          <h4>Option 1: Clear data (fastest)</h4>
           <ol class="steps-list">
             <li>Open ByeFeed and go to <span class="ui">Settings</span>.</li>
             <li>Under <strong>Account</strong>, tap <span class="ui">Account with no email</span>.</li>
@@ -306,7 +184,7 @@
             Google Play subscription isn&rsquo;t cancelled, and Google Play reports it to the app again the next time
             you open ByeFeed.</p>
 
-          <h3>Option 2: Add an email, then delete</h3>
+          <h4>Option 2: Add an email, then delete</h4>
           <p>On the same page, tap <span class="ui">Add email or Google sign-in</span> and add an email address or your Google
             account. This attaches to the account you already have, keeping the same Account ID and backup. Then follow
             the <a href="#email">email</a> or <a href="#google">Google</a> steps. Only worth it if you want the account
@@ -317,11 +195,79 @@
             <p>An account with no email can only be reached from the phone it was created on, and its Account ID is
               shown only there. If you uninstall ByeFeed or clear its data first, neither of us can easily find the
               account again. See <a href="#uninstall">Uninstalling is not deleting</a>.</p>
-          </div>
-        </section>
+          </div></section>
+        </div>
+        <div class="chooser-panel" id="panel-out">
+          <h3 class="panel-title">Sign in</h3>
+          <p>You are <strong>not signed in on this phone</strong>. If you have never created an account or signed in
+                with Google or redeemed an unlock code, you have no account records to delete. Provider connection
+                logs are covered by the <a href="../privacy/index.html#retention">Privacy Policy</a>. To remove
+                ByeFeed&rsquo;s data from your phone, uninstall the app or clear its data in Android&rsquo;s settings.
+              </p>
+              <p class="muted">Signed in before, on this phone or another one? That account still exists. Sign in and
+                follow the steps for <a href="#email">email</a> or <a href="#google">Google</a> accounts, or <a
+                  href="#by-email">ask us</a>.</p>
+        </div>
+      </div>
+    </section>
 
-        <section id="by-email" aria-labelledby="h-by-email">
-          <h2 id="h-by-email">Can&rsquo;t use the app? Ask us</h2>
+    <section class="band band-tight wrap" id="what-happens" aria-labelledby="h-what-happens">
+      <h2 class="big-title" id="h-what-happens">What goes, what stays.</h2>
+      <div class="fate-before"><p>When you confirm <span class="ui">Delete account</span> or <span class="ui">Clear data</span>, the app asks
+            our database to delete your account. Once the server confirms the request, the account and the live
+            records listed below are removed. Audit records, provider logs and older backups have the exceptions
+            explained below.</p></div>
+      <div class="callout callout-danger">
+            <span class="callout-title">Immediate and permanent</span>
+            <p>Deletion takes effect as soon as you confirm, and can&rsquo;t be undone. There is no way to recover the
+              account afterwards.</p>
+          </div>
+      <div class="fate">
+        <div class="fate-card"><img class="duo-l" src="../assets/icons/cloud.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/cloud_dark.svg" width="56" height="56" alt=""><h3>Deleted from our servers, immediately</h3><ul>
+            <li>your account: Account ID, email address, password hash, and linked Apple or Google sign-in details;</li>
+            <li>your cloud backup: block groups, schedules, limits, protection and cooldown settings, PIN hash, redirect
+              site, statistics counters, pause history and app labels;</li>
+            <li>your ByeFeed subscription record, including its App Store transaction ID or Google Play purchase token;
+            </li>
+            <li>your username, your place on the leaderboard, your pacts, your mode runs and your trophies;</li>
+            <li>any code redemptions and redemption attempts, the recipient links for in-app messages, and your
+              profile and any transfer tokens.</li>
+          </ul></div>
+        <div class="fate-card"><img class="duo-l" src="../assets/icons/phone.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/phone_dark.svg" width="56" height="56" alt=""><h3>Deleted from your phone</h3><p>Your groups, statistics and settings are reset on this phone, and blocking stops. Some locally copied
+            Studio pictures, cached files and purchase-recovery records can remain in private app storage. Clear
+            ByeFeed&rsquo;s data in Android&rsquo;s settings or uninstall to remove that storage. Account deletion
+            does not remotely erase local data on another phone.</p></div>
+        <div class="fate-card fate-stays"><img class="duo-l" src="../assets/icons/document.svg" width="56" height="56" alt=""><img class="duo-d" src="../assets/icons/document_dark.svg" width="56" height="56" alt=""><h3>Not deleted</h3><ul>
+            <li><strong>Your subscription with Apple or Google Play.</strong> It keeps renewing until you cancel it in
+              <a href="https://apps.apple.com/account/subscriptions">Apple Subscriptions</a> or the
+              <a href="https://play.google.com/store/account/subscriptions">Play Store</a>. Deleting your account
+              doesn&rsquo;t refund it either; see <a href="../faq/index.html#refund">refunds</a>.</li>
+            <li><strong>Apple&rsquo;s and Google&rsquo;s own records</strong> of your purchases, kept under their policies.
+            </li>
+            <li><strong>Database backups</strong> made before you deleted the account. Copies of its data can remain in
+              them until those backups expire. They are used only to recover the service, as described under <a
+                href="../privacy/index.html#backups">Backups</a> in the Privacy Policy.</li>
+            <li><strong>Emails you exchanged with us</strong>, which we keep as a record of the request.</li>
+            <li><strong>Admin audit records and reserved usernames.</strong> Deletion removes the target account ID
+              from audit entries, but moderation details can retain your former username. Blocked usernames remain
+              reserved to prevent reuse. See <a href="../privacy/index.html#retention">retention</a>.</li>
+            <li><strong>Provider service logs</strong>, such as connection and authentication logs, kept under the
+              provider&rsquo;s retention settings and policies.</li>
+            <li><strong>Original in-app messages and their aggregate counters.</strong> Your recipient link is removed,
+              but the message content remains until the people who run ByeFeed delete it.</li>
+          </ul></div>
+      </div>
+      <div class="fate-after"><p>You can create a new account at any time. It starts empty.</p></div>
+    </section>
+
+    <section class="field" id="by-email" aria-labelledby="h-by-email">
+      <div class="wrap ask">
+        <div class="ask-head">
+          <img src="../assets/icons/mail.svg" width="96" height="96" alt="">
+          <h2 class="big-title" id="h-by-email">Can&rsquo;t use the app? Ask us.</h2>
+          <a class="btn btn-primary" href="mailto:support@brosdolz.com?subject=Delete%20my%20account">Email support</a>
+        </div>
+        <div class="ask-body">
           <p>If you can&rsquo;t open ByeFeed or can&rsquo;t sign in, email <a
               href="mailto:support@brosdolz.com?subject=Delete%20my%20account">support@brosdolz.com</a> with the subject
             <strong>&ldquo;Delete my account&rdquo;</strong>. So that we delete the right account and nobody
@@ -350,61 +296,17 @@
             account&rsquo;s email and none of the details above, we may not be able to tell which account is yours. An
             account with no email that we can&rsquo;t identify is still deleted automatically after 90 days without
             activity, unless it holds Pro.</p>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <section id="what-happens" aria-labelledby="h-what-happens">
-          <h2 id="h-what-happens">What deletion removes</h2>
-          <div class="callout callout-danger">
-            <span class="callout-title">Immediate and permanent</span>
-            <p>Deletion takes effect as soon as you confirm, and can&rsquo;t be undone. There is no way to recover the
-              account afterwards.</p>
-          </div>
-          <p>When you confirm <span class="ui">Delete account</span> or <span class="ui">Clear data</span>, the app asks
-            our database to delete your account. Once the server confirms the request, the account and the live
-            records listed below are removed. Audit records, provider logs and older backups have the exceptions
-            explained below.</p>
-          <h3>Deleted from our servers, immediately</h3>
-          <ul>
-            <li>your account: Account ID, email address, password hash, and linked Apple or Google sign-in details;</li>
-            <li>your cloud backup: block groups, schedules, limits, protection and cooldown settings, PIN hash, redirect
-              site, statistics counters, pause history and app labels;</li>
-            <li>your ByeFeed subscription record, including its App Store transaction ID or Google Play purchase token;
-            </li>
-            <li>your username, your place on the leaderboard, your pacts, your mode runs and your trophies;</li>
-            <li>any code redemptions and redemption attempts, the recipient links for in-app messages, and your
-              profile and any transfer tokens.</li>
-          </ul>
-          <h3>Deleted from your phone</h3>
-          <p>Your groups, statistics and settings are reset on this phone, and blocking stops. Some locally copied
-            Studio pictures, cached files and purchase-recovery records can remain in private app storage. Clear
-            ByeFeed&rsquo;s data in Android&rsquo;s settings or uninstall to remove that storage. Account deletion
-            does not remotely erase local data on another phone.</p>
-          <h3>Not deleted</h3>
-          <ul>
-            <li><strong>Your subscription with Apple or Google Play.</strong> It keeps renewing until you cancel it in
-              <a href="https://apps.apple.com/account/subscriptions">Apple Subscriptions</a> or the
-              <a href="https://play.google.com/store/account/subscriptions">Play Store</a>. Deleting your account
-              doesn&rsquo;t refund it either; see <a href="../faq/index.html#refund">refunds</a>.</li>
-            <li><strong>Apple&rsquo;s and Google&rsquo;s own records</strong> of your purchases, kept under their policies.
-            </li>
-            <li><strong>Database backups</strong> made before you deleted the account. Copies of its data can remain in
-              them until those backups expire. They are used only to recover the service, as described under <a
-                href="../privacy/index.html#backups">Backups</a> in the Privacy Policy.</li>
-            <li><strong>Emails you exchanged with us</strong>, which we keep as a record of the request.</li>
-            <li><strong>Admin audit records and reserved usernames.</strong> Deletion removes the target account ID
-              from audit entries, but moderation details can retain your former username. Blocked usernames remain
-              reserved to prevent reuse. See <a href="../privacy/index.html#retention">retention</a>.</li>
-            <li><strong>Provider service logs</strong>, such as connection and authentication logs, kept under the
-              provider&rsquo;s retention settings and policies.</li>
-            <li><strong>Original in-app messages and their aggregate counters.</strong> Your recipient link is removed,
-              but the message content remains until the people who run ByeFeed delete it.</li>
-          </ul>
-          <p>You can create a new account at any time. It starts empty.</p>
-        </section>
-
-        <section id="uninstall" aria-labelledby="h-uninstall">
-          <h2 id="h-uninstall">Uninstalling is not deleting</h2>
-          <p>Uninstalling ByeFeed, or clearing its data in Android&rsquo;s settings, removes what is stored on your
+    <section class="band wrap" aria-labelledby="h-more">
+      <h2 class="big-title center" id="h-more">Good to know</h2>
+      <div class="faq-list">
+          <details class="faq-item" id="uninstall">
+            <summary>Does uninstalling delete my account?</summary>
+            <div class="answer">
+              <p>Uninstalling ByeFeed, or clearing its data in Android&rsquo;s settings, removes what is stored on your
             phone. It doesn&rsquo;t delete your account or its cloud backup, and it doesn&rsquo;t cancel a subscription.
           </p>
           <ul>
@@ -418,10 +320,55 @@
           </ul>
           <p>For everything ByeFeed collects and how long it is kept, see the <a href="../privacy/index.html">Privacy
               Policy</a>.</p>
-        </section>
-
-      </article>
-    </div>
+            </div>
+          </details>
+          <details class="faq-item" id="have-account">
+            <summary>Do I have an account?</summary>
+            <div class="answer">
+              <p>ByeFeed works without an account, so it is worth checking first. Four things are easy to mix up:</p>
+              <ul>
+            <li><strong>Having the app installed</strong> does not create an account or cloud backup by itself.
+              The app can still request in-app messages and send message events; providers may keep connection logs.</li>
+            <li><strong>Having data on your phone.</strong> Your block groups, settings and statistics live in the
+              app&rsquo;s private storage on your phone, whether or not you have an account. Uninstalling the app or
+              clearing its data removes them. This data is not an account.</li>
+            <li><strong>Being signed in</strong> means the app on this phone is connected to an account. You can only be
+              signed in to an account that exists.</li>
+            <li><strong>Having an account</strong> means a record exists on our servers, identified by an
+              <strong>Account ID</strong> and holding your cloud backup. One is created only when you create an account
+              with email and password, sign in with Google, or redeem an unlock code while signed out. Choosing <span
+                class="ui">Continue without an account</span> during setup creates nothing.</li>
+          </ul>
+            </div>
+          </details>
+          <details class="faq-item" id="account-id">
+            <summary>What is the Account ID?</summary>
+            <div class="answer">
+              <p>Every ByeFeed account is identified by an <strong>Account ID</strong>, a random code created with the
+                account (technically a UUID from our authentication service). &ldquo;Account ID&rdquo; is the only name the
+                app uses for it; ByeFeed doesn&rsquo;t show a &ldquo;UID&rdquo; or &ldquo;user ID&rdquo;.</p>
+              <p>Your account page shows it. Tap the row to copy it. For an account with no email address, it is the one
+                way to tell us which account is yours.</p>
+              <p>If Settings shows <span class="ui">Sign in</span>, you are not signed in to any account on this phone,
+                so there is no Account ID to show.</p>
+            </div>
+          </details>
+          <details class="faq-item" id="codes">
+            <summary>What are the 6-digit codes for?</summary>
+            <div class="answer">
+              <p>ByeFeed has no passwordless or code-only sign-in. The 6-digit codes we email are used only to:</p>
+          <ul>
+            <li>confirm a new account created with email and password,</li>
+            <li>reset a forgotten password, and</li>
+            <li>confirm a change of email address.</li>
+          </ul>
+          <p>So an account you confirmed with a code is an <strong>email and password account</strong>. Delete it with
+            the <a href="#email">steps above</a>. If you don&rsquo;t know the password, use <span class="ui">Forgot
+              password?</span> to get a code and set a new one first. Codes expire after 15 minutes.</p>
+            </div>
+          </details>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">

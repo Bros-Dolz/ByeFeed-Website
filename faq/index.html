@@ -34,6 +34,7 @@
   <meta name="twitter:image" content="https://byefeed.app/assets/img/og-image.png">
   <script>(function () { var d = document.documentElement, t = null; d.classList.add("js"); try { t = localStorage.getItem("bf-theme") } catch (e) { } if (t !== "light" && t !== "dark") t = "light"; d.setAttribute("data-theme", t) })();</script>
   <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/faq.js" defer></script>
 </head>
 
 <body>
@@ -93,33 +94,60 @@
     </div>
   </header>
   <main id="main">
-    <div class="page-head">
-      <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="../index.html">Home</a></li>
-            <li><span aria-current="page">FAQ</span></li>
-          </ol>
-        </nav>
-        <h1>Frequently asked questions</h1>
-        <p class="lead">Straight answers about how ByeFeed works, what it does with your data, and how to get help.
-          Can&rsquo;t find yours? Email <a href="mailto:support@brosdolz.com">support@brosdolz.com</a>.</p>
-        <ul class="pill-nav" aria-label="Topics">
-          <li><a href="#platforms">Platforms</a></li>
-          <li><a href="#privacy-data">Privacy &amp; data</a></li>
-          <li><a href="#account">Your account</a></li>
-          <li><a href="#payments">Payments &amp; refunds</a></li>
-          <li><a href="#help">Support</a></li>
-          <li><a href="#blocking">Blocking</a></li>
-        </ul>
+    <div class="page-hero field">
+      <div class="wrap page-hero-grid">
+        <div>
+          <h1>Questions, answered.</h1>
+          <p class="lead">Pick a topic, or search for a word.</p>
+          <div class="faq-search" role="search">
+            <label class="sr-only" for="faq-q">Search the questions</label>
+            <img src="../assets/icons/search.svg" width="28" height="28" alt="">
+            <input id="faq-q" type="search" placeholder="Search the questions" autocomplete="off">
+          </div>
+        </div>
+        <span class="page-hero-icon"><img src="../assets/icons/chat.svg" width="220" height="220" alt=""></span>
       </div>
     </div>
 
     <div class="wrap page-body">
+      <nav aria-label="Topics">
+        <ul class="topic-tiles">
+          <li><a href="#blocking"><img class="duo-l" src="../assets/icons/block.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/block_dark.svg" width="44" height="44" alt=""><span>Blocking</span></a></li>
+          <li><a href="#platforms"><img class="duo-l" src="../assets/icons/phone.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/phone_dark.svg" width="44" height="44" alt=""><span>Platforms</span></a></li>
+          <li><a href="#privacy-data"><img class="duo-l" src="../assets/icons/eyeOff.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/eyeOff_dark.svg" width="44" height="44" alt=""><span>Privacy &amp; data</span></a></li>
+          <li><a href="#account"><img class="duo-l" src="../assets/icons/profile.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="44" height="44" alt=""><span>Your account</span></a></li>
+          <li><a href="#payments"><img class="duo-l" src="../assets/icons/crown.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/crown_dark.svg" width="44" height="44" alt=""><span>Payments &amp; refunds</span></a></li>
+          <li><a href="#help"><img class="duo-l" src="../assets/icons/mail.svg" width="44" height="44" alt=""><img class="duo-d" src="../assets/icons/mail_dark.svg" width="44" height="44" alt=""><span>Support</span></a></li>
+        </ul>
+      </nav>
+      <p class="faq-count" role="status" hidden></p>
+
+      <section class="faq-group" id="blocking" aria-labelledby="h-blocking">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/block.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/block_dark.svg" width="64" height="64" alt=""><h2 id="h-blocking">Blocking</h2></div>
+        <div class="faq-list">
+          <details class="faq-item" id="uninstall">
+            <summary>Can I uninstall ByeFeed to get around a block?</summary>
+            <div class="answer">
+              <p>By default, yes. Nothing stops you removing the app.</p>
+              <p>To close that loophole, turn on <strong>Prevent Uninstall</strong> in Settings. ByeFeed then uses
+                Android&rsquo;s device admin feature to stop itself being uninstalled while the setting is on. If you
+                have set a PIN, turning the setting off asks for it.</p>
+              <p>That is all device admin is used for. ByeFeed cannot lock, wipe or otherwise control your phone.</p>
+            </div>
+          </details>
+          <details class="faq-item" id="restart">
+            <summary>Does blocking survive a restart?</summary>
+            <div class="answer">
+              <p>Yes. Blocking starts again by itself after your phone restarts or ByeFeed updates. To keep Android from
+                stopping it in the background, allow ByeFeed to ignore battery optimisation when the app asks.</p>
+            </div>
+          </details>
+        </div>
+      </section>
 
       <section class="faq-group" id="platforms" aria-labelledby="h-platforms">
-        <h2 id="h-platforms">Platforms &amp; availability</h2>
-        <div class="faq-list left">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/phone.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/phone_dark.svg" width="64" height="64" alt=""><h2 id="h-platforms">Platforms &amp; availability</h2></div>
+        <div class="faq-list">
           <details class="faq-item" id="iphone">
             <summary>Is ByeFeed available on iPhone?</summary>
             <div class="answer">
@@ -152,8 +180,8 @@
       </section>
 
       <section class="faq-group" id="privacy-data" aria-labelledby="h-privacy">
-        <h2 id="h-privacy">Privacy &amp; data</h2>
-        <div class="faq-list left">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/eyeOff.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/eyeOff_dark.svg" width="64" height="64" alt=""><h2 id="h-privacy">Privacy &amp; data</h2></div>
+        <div class="faq-list">
           <details class="faq-item" id="data">
             <summary>What data does ByeFeed collect?</summary>
             <div class="answer">
@@ -258,8 +286,8 @@
       </section>
 
       <section class="faq-group" id="account" aria-labelledby="h-account">
-        <h2 id="h-account">Your account</h2>
-        <div class="faq-list left">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/profile.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="64" height="64" alt=""><h2 id="h-account">Your account</h2></div>
+        <div class="faq-list">
           <details class="faq-item" id="no-account">
             <summary>Can I use ByeFeed without creating an account?</summary>
             <div class="answer">
@@ -329,8 +357,8 @@
       </section>
 
       <section class="faq-group" id="payments" aria-labelledby="h-payments">
-        <h2 id="h-payments">Payments &amp; refunds</h2>
-        <div class="faq-list left">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/crown.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/crown_dark.svg" width="64" height="64" alt=""><h2 id="h-payments">Payments &amp; refunds</h2></div>
+        <div class="faq-list">
           <details class="faq-item" id="free-vs-pro">
             <summary>What&rsquo;s free, and what does Pro add?</summary>
             <div class="answer">
@@ -386,8 +414,8 @@
       </section>
 
       <section class="faq-group" id="help" aria-labelledby="h-help">
-        <h2 id="h-help">Support</h2>
-        <div class="faq-list left">
+        <div class="faq-topic"><img class="duo-l" src="../assets/icons/mail.svg" width="64" height="64" alt=""><img class="duo-d" src="../assets/icons/mail_dark.svg" width="64" height="64" alt=""><h2 id="h-help">Support</h2></div>
+        <div class="faq-list">
           <details class="faq-item" id="contact">
             <summary>How can I contact support?</summary>
             <div class="answer">
@@ -415,35 +443,12 @@
         </div>
       </section>
 
-      <section class="faq-group" id="blocking" aria-labelledby="h-blocking">
-        <h2 id="h-blocking">Blocking</h2>
-        <div class="faq-list left">
-          <details class="faq-item" id="uninstall">
-            <summary>Can I uninstall ByeFeed to get around a block?</summary>
-            <div class="answer">
-              <p>By default, yes. Nothing stops you removing the app.</p>
-              <p>To close that loophole, turn on <strong>Prevent Uninstall</strong> in Settings. ByeFeed then uses
-                Android&rsquo;s device admin feature to stop itself being uninstalled while the setting is on. If you
-                have set a PIN, turning the setting off asks for it.</p>
-              <p>That is all device admin is used for. ByeFeed cannot lock, wipe or otherwise control your phone.</p>
-            </div>
-          </details>
-          <details class="faq-item" id="restart">
-            <summary>Does blocking survive a restart?</summary>
-            <div class="answer">
-              <p>Yes. Blocking starts again by itself after your phone restarts or ByeFeed updates. To keep Android from
-                stopping it in the background, allow ByeFeed to ignore battery optimisation when the app asks.</p>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <aside class="card help-box" aria-labelledby="h-still">
+      <aside class="help-box field" aria-labelledby="h-still">
         <div>
           <h2 id="h-still">Still stuck?</h2>
           <p>Email us and tell us what is going on.</p>
         </div>
-        <a class="btn btn-primary" href="mailto:support@brosdolz.com"><img class="duo-l" src="../assets/icons/mail_dark.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/mail.svg" width="26" height="26" alt=""> Email support</a>
+        <a class="btn btn-primary" href="mailto:support@brosdolz.com"><img src="../assets/icons/mail_dark.svg" width="26" height="26" alt=""> Email support</a>
       </aside>
     </div>
   </main>
