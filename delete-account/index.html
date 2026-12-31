@@ -8,9 +8,8 @@
   <meta name="description"
     content="How to delete your ByeFeed account and its cloud backup: for email and Google accounts, accounts with no email, and by email if you can't open the app. What is deleted, and what isn't.">
   <link rel="canonical" href="https://byefeed.app/delete-account/">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#FFF7E6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1C1A17" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF7E6">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/img/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -33,7 +32,7 @@
   <meta name="twitter:description"
     content="How to delete your ByeFeed account and its cloud backup: for email and Google accounts, accounts with no email, and by email if you can't open the app. What is deleted, and what isn't.">
   <meta name="twitter:image" content="https://byefeed.app/assets/img/og-image.png">
-  <script>(function () { var d = document.documentElement, t = null; d.classList.add("js"); try { t = localStorage.getItem("bf-theme") } catch (e) { } if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; d.setAttribute("data-theme", t) })();</script>
+  <script>(function () { var d = document.documentElement, t = null; d.classList.add("js"); try { t = localStorage.getItem("bf-theme") } catch (e) { } if (t !== "light" && t !== "dark") t = "light"; d.setAttribute("data-theme", t) })();</script>
   <script src="../assets/js/site.js" defer></script>
 </head>
 
@@ -62,36 +61,6 @@
       stroke-linejoin="round">
       <path d="M8 5v14l11-7z" fill="currentColor" stroke="none" />
     </symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="12" r="4" />
-      <path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
-    </symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" />
-    </symbol>
-    <symbol id="i-login" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M14 4.5h3.5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H14" />
-      <path d="M10 16.5 14.5 12 10 7.5M14.5 12H4" />
-    </symbol>
-    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="8" r="3.8" />
-      <path d="M4.5 20c.8-3.6 3.9-5.8 7.5-5.8s6.7 2.2 7.5 5.8" />
-    </symbol>
-    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="8" cy="15.5" r="4" />
-      <path d="m10.9 12.6 8.6-8.6M16.5 7l2.5 2.5M14 9.5l2 2" />
-    </symbol>
-    <symbol id="i-account" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="12" r="9" />
-      <circle cx="12" cy="10" r="3" />
-      <path d="M6.5 18.2c1.3-2 3.2-3 5.5-3s4.2 1 5.5 3" />
-    </symbol>
   </svg>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -113,12 +82,7 @@
       <div class="header-actions">
         <button class="theme-toggle" type="button" aria-pressed="false" title="Switch to dark theme">
           <span class="sr-only">Dark theme</span>
-          <svg class="icon-moon" aria-hidden="true" focusable="false">
-            <use href="#i-moon" />
-          </svg>
-          <svg class="icon-sun" aria-hidden="true" focusable="false">
-            <use href="#i-sun" />
-          </svg>
+          <img class="duo-l" src="../assets/icons/moon.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/sun_dark.svg" width="26" height="26" alt="">
         </button>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
           <span class="sr-only">Menu</span>
@@ -211,9 +175,7 @@
             <div class="card state">
               <p class="state-label">1 &middot; Not signed in</p>
               <div class="row-mock" role="img" aria-label="Settings row: Sign in.">
-                <svg aria-hidden="true" focusable="false">
-                  <use href="#i-login" />
-                </svg>
+                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
                 <span class="row-title" aria-hidden="true">Sign in</span>
               </div>
               <p>You are <strong>not signed in on this phone</strong>. If you have never created an account or signed in
@@ -229,9 +191,7 @@
             <div class="card state">
               <p class="state-label">2 &middot; Account with no email</p>
               <div class="row-mock" role="img" aria-label="Settings row: Account with no email.">
-                <svg aria-hidden="true" focusable="false">
-                  <use href="#i-user" />
-                </svg>
+                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
                 <span class="row-title" aria-hidden="true">Account with no email</span>
               </div>
               <p>You <strong>have an account</strong>, one with no email address or password on it. It was created when
@@ -239,9 +199,7 @@
                 open its account page, which shows its <strong>Account ID</strong>:</p>
               <div class="row-mock" role="img"
                 aria-label="Example of the Account ID row: a long code of letters, numbers and dashes.">
-                <svg aria-hidden="true" focusable="false">
-                  <use href="#i-key" />
-                </svg>
+                <img class="duo-l" src="../assets/icons/key.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/key_dark.svg" width="26" height="26" alt="">
                 <span class="row-title" aria-hidden="true">Account ID</span>
                 <span class="row-sub" aria-hidden="true"><span
                     class="row-id">1f0e6c9a-52b4-4c7e-9a0d-7b3e2f18c645</span></span>
@@ -253,9 +211,7 @@
             <div class="card state">
               <p class="state-label">3 &middot; Email or Google account</p>
               <div class="row-mock" role="img" aria-label="Settings row: your email address, partly hidden.">
-                <svg aria-hidden="true" focusable="false">
-                  <use href="#i-account" />
-                </svg>
+                <img class="duo-l" src="../assets/icons/profile.svg" width="26" height="26" alt=""><img class="duo-d" src="../assets/icons/profile_dark.svg" width="26" height="26" alt="">
                 <span class="row-title" aria-hidden="true">jo*****e@g***l.com</span>
               </div>
               <p>You <strong>have an account and are signed in</strong>. Your email address is shown partly hidden. Tap

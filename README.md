@@ -39,13 +39,18 @@ the domain must be live before a build with those links ships.
 
 - `assets/css/site.css`: the whole design system. Its colour tokens are the
   app's own, from `assets/brand/byefeed-tokens.json`.
-- `assets/js/site.js`: the light/dark switch, the mobile menu, the footer year,
+- `assets/js/home.js`: the home page's demo phone, app picker and modes.
+- `assets/js/site.js`: the light/dark switch (light is the default), the mobile menu, the footer year,
   and opening the FAQ answer a link points to.
 - `assets/js/pricing.js`: prices in the visitor's currency. The country comes
   from a saved choice, then the timezone, then the browser language, then the
   US, with a picker. Only the home page loads it.
 - `assets/fonts/`: Sora Bold and Nunito, subset to WOFF2 from `assets/fonts/`
   in the repo (OFL licence included).
+- `assets/icons/`: the app's own icons, light and `_dark`, copied from
+  `assets/icons/` in the app repository. `assets/logos/`: the nine apps' logos.
+- `assets/img/screens/`: real captures of ByeFeed 1.0 with sample data, light and
+  `-dark`. Replace them when a screen's design changes.
 - `assets/img/`: favicon, app icons, and the 1200×630 link-preview image.
 
 The site loads nothing from other domains and sets no cookies. The browser's

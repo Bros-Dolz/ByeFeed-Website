@@ -6,15 +6,13 @@
   "use strict";
 
   // ---- Light / dark theme -------------------------------------------------
-  // A small script in each page's <head> already set data-theme before the
-  // first paint: the visitor's saved choice, or else what their device prefers.
-  // This wires up the button. A choice is remembered in this browser only
-  // (localStorage "bf-theme"); until one is made, the page keeps following the
-  // device, including when the device switches between light and dark.
+  // Light is the default, as in the app. A small script in each page's <head>
+  // already set data-theme before the first paint: the visitor's saved choice,
+  // or light. This wires up the button; a choice is remembered in this browser
+  // only (localStorage "bf-theme").
   var root = document.documentElement;
   var themeBtn = document.querySelector(".theme-toggle");
   var THEME_KEY = "bf-theme";
-  var darkQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function savedTheme() {
     try {
@@ -37,7 +35,7 @@
     for (var m = 0; m < metas.length; m++) metas[m].setAttribute("content", dark ? "#1C1A17" : "#FFF7E6");
   }
 
-  applyTheme(savedTheme() || (darkQuery && darkQuery.matches ? "dark" : "light"));
+  applyTheme(savedTheme() || "light");
 
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
@@ -45,14 +43,6 @@
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       applyTheme(next);
     });
-  }
-
-  if (darkQuery) {
-    var onSchemeChange = function () {
-      if (!savedTheme()) applyTheme(darkQuery.matches ? "dark" : "light");
-    };
-    if (darkQuery.addEventListener) darkQuery.addEventListener("change", onSchemeChange);
-    else if (darkQuery.addListener) darkQuery.addListener(onSchemeChange);
   }
 
   // ---- Mobile menu --------------------------------------------------------
