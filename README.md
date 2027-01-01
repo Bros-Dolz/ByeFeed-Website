@@ -20,6 +20,7 @@ footer.
 | FAQ | `faq/index.html` | `/faq/` |
 | Privacy Policy | `privacy/index.html` | `/privacy/` |
 | Delete Account | `delete-account/index.html` | `/delete-account/` |
+| Terms | `terms/index.html` | `/terms/` |
 | Not found | `404.html` | any unknown address (GitHub Pages serves it automatically) |
 | Old addresses | `privacy.html`, `account-deletion.html` | redirect to the pages above; older app builds and store listings link here, so keep them |
 
@@ -42,6 +43,7 @@ the domain must be live before a build with those links ships.
 - `assets/js/home.js`: the home page's demo phone, app picker and modes.
 - `assets/js/site.js`: the light/dark switch (light is the default), the mobile menu, the footer year,
   and opening the FAQ answer a link points to.
+- `assets/js/faq.js`: the FAQ search. `assets/js/delete-account.js`: the chooser on Delete Account.
 - `assets/js/pricing.js`: prices in the visitor's currency. The country comes
   from a saved choice, then the timezone, then the browser language, then the
   US, with a picker. Only the home page loads it.
