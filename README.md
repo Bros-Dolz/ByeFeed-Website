@@ -57,6 +57,10 @@ the domain must be live before a build with those links ships.
   play.google.com/intl/en_us/badges. Never redraw, crop or recolour it.
 - `assets/img/`: favicon, app icons, and the 1200×630 link-preview image.
 
+Cloudflare and browsers keep CSS and JavaScript for up to 4 hours, so the pages link
+them with a version (`site.css?v=2027-01-01`). Whenever a CSS or JS file changes,
+change that version in every page, or visitors get new pages with old files.
+
 The site loads nothing from other domains and sets no cookies. The browser's
 local storage holds the visitor's chosen theme (`bf-theme`) and pricing country
 (`bf-country`), and nothing else. The Privacy Policy says so, so update it if
